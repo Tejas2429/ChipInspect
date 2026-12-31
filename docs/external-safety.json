@@ -1,0 +1,49 @@
+{
+  "deployed_external_cases": [
+    {
+      "id": "ea05e417-f362-4e70-b574-5ba94ce5632c",
+      "source": "Y_000947.jpg",
+      "profile": "color",
+      "outcome": "review_required",
+      "detections": 0
+    },
+    {
+      "id": "51186a1a-c74e-4588-a9ed-d3c3d6da19d6",
+      "source": "Y_000947.jpg",
+      "profile": "gray",
+      "outcome": "review_required",
+      "detections": 0
+    },
+    {
+      "id": "e0d34ca8-d3d6-409b-bf20-4f046001e5cc",
+      "source": "S_11871298.jpg",
+      "profile": "color",
+      "outcome": "review_required",
+      "detections": 0
+    },
+    {
+      "id": "fcee48ce-661f-4fb1-8bd8-a35f719c54dc",
+      "source": "S_11871298.jpg",
+      "profile": "gray",
+      "outcome": "review_required",
+      "detections": 1
+    },
+    {
+      "id": "ea359421-65a3-4eaa-9d56-66a464b9ebf9",
+      "source": "S_12600718.jpg",
+      "profile": "color",
+      "outcome": "review_required",
+      "detections": 0
+    },
+    {
+      "id": "98d05f3e-627e-4a4c-bddd-35ca8c84cc81",
+      "source": "S_12600718.jpg",
+      "profile": "gray",
+      "outcome": "review_required",
+      "detections": 0
+    }
+  ],
+  "prior_benchmark_images_audited": 1000,
+  "new_guard_flags_on_prior_benchmark": 0,
+  "limitation": "Heuristics only: matching dimensions and binary tones cannot establish in-distribution input or safety."
+}

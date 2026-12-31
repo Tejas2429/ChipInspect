@@ -1,0 +1,6 @@
+{
+  "baseline_metadata_sha256": "fd457e523f10a08a9eb13122c57c18a1fd365a9eb43c6e26b7297614508fa749",
+  "protocol": "Fixed two-epoch fine-tune at 416, batch 8, CPU4, freeze first five modules, AdamW lr0 0.00015, warmup 0.5. Train 1,024 class-balanced small-defect original positives, 1,024 unused adaptation photos, 512 train ROI negatives. Best checkpoint by old validation only. Fit validation class thresholds with/without the frozen AOI verifier, requiring higher TP within current-model FP-box/image/proxy budgets, preferring 80% budgets; select by TP then fewer false boxes. External VisA normal development PCB1/2 must not increase flagged images. Open fresh AOI and VisA PCB3/4 final once after freezing. Accept only higher fresh AOI TP with no increase in FP boxes/FP images/proxy flags and no increase in external-clean flags. Do not tune on final results.",
+  "test_freshness": "Unused original adaptation groups never used by prior training or inference, excluding every prior test/validation/training group. Same source collection; physical board identity unknown.",
+  "clean_evaluation": "VisA author-normal images are external domain, not target-camera AOI clean certification. Manual verified-clean review export supported separately; no crop proxies may be called verified clean."
+}

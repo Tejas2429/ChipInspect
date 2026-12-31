@@ -1,0 +1,13 @@
+{
+  "api_model_ready": true,
+  "prometheus_scrape_up": true,
+  "yolo_readiness_metric": 1,
+  "grafana_database": "ok",
+  "dashboard_provisioned": true,
+  "dashboard_panels": 8,
+  "urls": {
+    "api": "http://127.0.0.1:8017",
+    "prometheus": "http://127.0.0.1:9097",
+    "grafana": "http://127.0.0.1:3007"
+  }
+}

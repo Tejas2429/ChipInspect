@@ -1,0 +1,322 @@
+{
+  "versions": {
+    "current_aoi": "yolo-pcb-df7f61d4fbe3-pd6c47c75",
+    "candidate": "yolo-pcb-df7f61d4fbe3-p2c418f45"
+  },
+  "manifest_sha256": "36f83df4a6943697ab7c6ca407c4130f30f7d9b659a3b18e44dd723c17125a72",
+  "candidate_metadata_sha256": "fd457e523f10a08a9eb13122c57c18a1fd365a9eb43c6e26b7297614508fa749",
+  "baseline_metadata_sha256": "5f19ab6820b69f707cbab82a41f2512a0d0cfbd7b1b3152ccc345648f5bafa13",
+  "fresh_acceptance": "Strictly higher fresh TP; no increase in FP boxes, FP images or ROI flags",
+  "limits": "Same AOI collection; physical board identities unknown. No verified clean boards. ROI negatives are annotation-free proxies, not production clean-board FPR. Five supported classes only; manual review remains mandatory.",
+  "results": {
+    "current_aoi": {
+      "metrics": {
+        "tp": 187,
+        "fp": 39,
+        "fn": 348,
+        "precision": 0.827433628318584,
+        "recall": 0.34953271028037386,
+        "f1": 0.4914586070959264,
+        "f2": 0.39518174133558753,
+        "images": 485,
+        "shared_positive_images": 288,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.08041237113402062,
+        "shared_positive_unflagged_rate": 0.4236111111111111,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 34,
+        "roi_proxy_images": 200,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "average_precision": {
+        "map50": 0.6220857909707995,
+        "map50_95": 0.2717861109861129,
+        "per_class": {
+          "0": {
+            "ap50": 0.603641278961479,
+            "ap50_95": 0.2421087395214169
+          },
+          "1": {
+            "ap50": 0.7680365161946534,
+            "ap50_95": 0.425149938672154
+          },
+          "2": {
+            "ap50": 0.5597823327886401,
+            "ap50_95": 0.20684655362788246
+          },
+          "3": {
+            "ap50": 0.5032852035636928,
+            "ap50_95": 0.17570041326557426
+          },
+          "4": {
+            "ap50": 0.6756836233455319,
+            "ap50_95": 0.30912490984353674
+          }
+        },
+        "method": "101-point interpolated AP, confidence-ranked greedy box matching, IoU 0.50:0.05:0.95, shared detector proposal floor 0.05, max 300 proposals/image; not the previous Ultralytics evaluator"
+      },
+      "per_class": {
+        "0": {
+          "tp": 33,
+          "fp": 7,
+          "fn": 44,
+          "precision": 0.825,
+          "recall": 0.42857142857142855,
+          "f1": 0.5641025641025641,
+          "f2": 0.47413793103448276,
+          "images": 485,
+          "shared_positive_images": 62,
+          "verified_clean_images": 0,
+          "clean_false_alarm_rate": null,
+          "false_boxes_per_image": 0.01443298969072165,
+          "shared_positive_unflagged_rate": 0.43548387096774194,
+          "unscored_model_class_predictions": 0,
+          "fp_flagged_full_images": 6,
+          "roi_proxy_images": 200,
+          "roi_proxy_flags": 0,
+          "roi_proxy_flag_rate": 0.0
+        },
+        "1": {
+          "tp": 23,
+          "fp": 5,
+          "fn": 14,
+          "precision": 0.8214285714285714,
+          "recall": 0.6216216216216216,
+          "f1": 0.7076923076923075,
+          "f2": 0.6534090909090908,
+          "images": 485,
+          "shared_positive_images": 23,
+          "verified_clean_images": 0,
+          "clean_false_alarm_rate": null,
+          "false_boxes_per_image": 0.010309278350515464,
+          "shared_positive_unflagged_rate": 0.34782608695652173,
+          "unscored_model_class_predictions": 0,
+          "fp_flagged_full_images": 3,
+          "roi_proxy_images": 200,
+          "roi_proxy_flags": 0,
+          "roi_proxy_flag_rate": 0.0
+        },
+        "2": {
+          "tp": 38,
+          "fp": 6,
+          "fn": 87,
+          "precision": 0.8636363636363636,
+          "recall": 0.304,
+          "f1": 0.4497041420118343,
+          "f2": 0.349264705882353,
+          "images": 485,
+          "shared_positive_images": 93,
+          "verified_clean_images": 0,
+          "clean_false_alarm_rate": null,
+          "false_boxes_per_image": 0.012371134020618556,
+          "shared_positive_unflagged_rate": 0.5806451612903226,
+          "unscored_model_class_predictions": 0,
+          "fp_flagged_full_images": 6,
+          "roi_proxy_images": 200,
+          "roi_proxy_flags": 0,
+          "roi_proxy_flag_rate": 0.0
+        },
+        "3": {
+          "tp": 50,
+          "fp": 13,
+          "fn": 168,
+          "precision": 0.7936507936507936,
+          "recall": 0.22935779816513763,
+          "f1": 0.3558718861209964,
+          "f2": 0.26737967914438504,
+          "images": 485,
+          "shared_positive_images": 101,
+          "verified_clean_images": 0,
+          "clean_false_alarm_rate": null,
+          "false_boxes_per_image": 0.026804123711340205,
+          "shared_positive_unflagged_rate": 0.594059405940594,
+          "unscored_model_class_predictions": 0,
+          "fp_flagged_full_images": 13,
+          "roi_proxy_images": 200,
+          "roi_proxy_flags": 0,
+          "roi_proxy_flag_rate": 0.0
+        },
+        "4": {
+          "tp": 43,
+          "fp": 8,
+          "fn": 35,
+          "precision": 0.8431372549019608,
+          "recall": 0.5512820512820513,
+          "f1": 0.6666666666666667,
+          "f2": 0.5922865013774105,
+          "images": 485,
+          "shared_positive_images": 61,
+          "verified_clean_images": 0,
+          "clean_false_alarm_rate": null,
+          "false_boxes_per_image": 0.016494845360824743,
+          "shared_positive_unflagged_rate": 0.36065573770491804,
+          "unscored_model_class_predictions": 0,
+          "fp_flagged_full_images": 7,
+          "roi_proxy_images": 200,
+          "roi_proxy_flags": 0,
+          "roi_proxy_flag_rate": 0.0
+        }
+      }
+    },
+    "candidate": {
+      "metrics": {
+        "tp": 206,
+        "fp": 17,
+        "fn": 329,
+        "precision": 0.9237668161434978,
+        "recall": 0.3850467289719626,
+        "f1": 0.5435356200527706,
+        "f2": 0.4358865848497673,
+        "images": 485,
+        "shared_positive_images": 288,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.03505154639175258,
+        "shared_positive_unflagged_rate": 0.4270833333333333,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 16,
+        "roi_proxy_images": 200,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "average_precision": {
+        "map50": 0.6821635524111143,
+        "map50_95": 0.29139413415936294,
+        "per_class": {
+          "0": {
+            "ap50": 0.6419489155029068,
+            "ap50_95": 0.2779157165486506
+          },
+          "1": {
+            "ap50": 0.7563523576235439,
+            "ap50_95": 0.36478962125584874
+          },
+          "2": {
+            "ap50": 0.6236102200485804,
+            "ap50_95": 0.22285463586099424
+          },
+          "3": {
+            "ap50": 0.6351365091987301,
+            "ap50_95": 0.2303141927506449
+          },
+          "4": {
+            "ap50": 0.75376975968181,
+            "ap50_95": 0.3610965043806762
+          }
+        },
+        "method": "101-point interpolated AP, confidence-ranked greedy box matching, IoU 0.50:0.05:0.95, shared detector proposal floor 0.05, max 300 proposals/image; not the previous Ultralytics evaluator"
+      },
+      "per_class": {
+        "0": {
+          "tp": 25,
+          "fp": 2,
+          "fn": 52,
+          "precision": 0.9259259259259259,
+          "recall": 0.3246753246753247,
+          "f1": 0.48076923076923084,
+          "f2": 0.373134328358209,
+          "images": 485,
+          "shared_positive_images": 62,
+          "verified_clean_images": 0,
+          "clean_false_alarm_rate": null,
+          "false_boxes_per_image": 0.004123711340206186,
+          "shared_positive_unflagged_rate": 0.6129032258064516,
+          "unscored_model_class_predictions": 0,
+          "fp_flagged_full_images": 2,
+          "roi_proxy_images": 200,
+          "roi_proxy_flags": 0,
+          "roi_proxy_flag_rate": 0.0
+        },
+        "1": {
+          "tp": 13,
+          "fp": 1,
+          "fn": 24,
+          "precision": 0.9285714285714286,
+          "recall": 0.35135135135135137,
+          "f1": 0.5098039215686275,
+          "f2": 0.4012345679012346,
+          "images": 485,
+          "shared_positive_images": 23,
+          "verified_clean_images": 0,
+          "clean_false_alarm_rate": null,
+          "false_boxes_per_image": 0.002061855670103093,
+          "shared_positive_unflagged_rate": 0.6521739130434783,
+          "unscored_model_class_predictions": 0,
+          "fp_flagged_full_images": 1,
+          "roi_proxy_images": 200,
+          "roi_proxy_flags": 0,
+          "roi_proxy_flag_rate": 0.0
+        },
+        "2": {
+          "tp": 48,
+          "fp": 5,
+          "fn": 77,
+          "precision": 0.9056603773584906,
+          "recall": 0.384,
+          "f1": 0.5393258426966292,
+          "f2": 0.4339963833634719,
+          "images": 485,
+          "shared_positive_images": 93,
+          "verified_clean_images": 0,
+          "clean_false_alarm_rate": null,
+          "false_boxes_per_image": 0.010309278350515464,
+          "shared_positive_unflagged_rate": 0.4838709677419355,
+          "unscored_model_class_predictions": 0,
+          "fp_flagged_full_images": 5,
+          "roi_proxy_images": 200,
+          "roi_proxy_flags": 0,
+          "roi_proxy_flag_rate": 0.0
+        },
+        "3": {
+          "tp": 82,
+          "fp": 6,
+          "fn": 136,
+          "precision": 0.9318181818181818,
+          "recall": 0.3761467889908257,
+          "f1": 0.5359477124183006,
+          "f2": 0.4270833333333334,
+          "images": 485,
+          "shared_positive_images": 101,
+          "verified_clean_images": 0,
+          "clean_false_alarm_rate": null,
+          "false_boxes_per_image": 0.012371134020618556,
+          "shared_positive_unflagged_rate": 0.46534653465346537,
+          "unscored_model_class_predictions": 0,
+          "fp_flagged_full_images": 5,
+          "roi_proxy_images": 200,
+          "roi_proxy_flags": 0,
+          "roi_proxy_flag_rate": 0.0
+        },
+        "4": {
+          "tp": 38,
+          "fp": 3,
+          "fn": 40,
+          "precision": 0.926829268292683,
+          "recall": 0.48717948717948717,
+          "f1": 0.638655462184874,
+          "f2": 0.538243626062323,
+          "images": 485,
+          "shared_positive_images": 61,
+          "verified_clean_images": 0,
+          "clean_false_alarm_rate": null,
+          "false_boxes_per_image": 0.006185567010309278,
+          "shared_positive_unflagged_rate": 0.4426229508196721,
+          "unscored_model_class_predictions": 0,
+          "fp_flagged_full_images": 3,
+          "roi_proxy_images": 200,
+          "roi_proxy_flags": 0,
+          "roi_proxy_flag_rate": 0.0
+        }
+      }
+    }
+  },
+  "acceptance_passed": true,
+  "changes": {
+    "recall_pp": 3.5514018691588767,
+    "fp_boxes": -22,
+    "fp_flagged_full_images": -18,
+    "roi_proxy_flags": 0
+  }
+}

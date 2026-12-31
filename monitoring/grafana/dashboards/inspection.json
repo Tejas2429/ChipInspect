@@ -1,0 +1,19 @@
+{
+  "uid": "chipinspect-overview",
+  "title": "ChipInspect · Inspection Operations",
+  "schemaVersion": 40,
+  "version": 1,
+  "refresh": "10s",
+  "time": {"from": "now-1h", "to": "now"},
+  "tags": ["inspection", "local"],
+  "panels": [
+    {"id": 1, "type": "stat", "title": "API availability", "gridPos": {"h": 5, "w": 6, "x": 0, "y": 0}, "datasource": {"type": "prometheus", "uid": "chipinspect-prometheus"}, "targets": [{"expr": "up{job=\"chipinspect\"}", "refId": "A"}]},
+    {"id": 2, "type": "stat", "title": "Saved inspections (process lifetime)", "gridPos": {"h": 5, "w": 6, "x": 6, "y": 0}, "datasource": {"type": "prometheus", "uid": "chipinspect-prometheus"}, "targets": [{"expr": "sum(chipinspect_inspections_total)", "refId": "A"}]},
+    {"id": 3, "type": "stat", "title": "Ready models", "gridPos": {"h": 5, "w": 6, "x": 12, "y": 0}, "datasource": {"type": "prometheus", "uid": "chipinspect-prometheus"}, "targets": [{"expr": "sum(chipinspect_model_ready)", "refId": "A"}]},
+    {"id": 4, "type": "stat", "title": "HTTP errors / second", "gridPos": {"h": 5, "w": 6, "x": 18, "y": 0}, "datasource": {"type": "prometheus", "uid": "chipinspect-prometheus"}, "targets": [{"expr": "sum(rate(chipinspect_http_requests_total{status=~\"5..\"}[5m])) or vector(0)", "refId": "A"}]},
+    {"id": 5, "type": "timeseries", "title": "HTTP p95 latency (seconds)", "gridPos": {"h": 8, "w": 12, "x": 0, "y": 5}, "datasource": {"type": "prometheus", "uid": "chipinspect-prometheus"}, "targets": [{"expr": "histogram_quantile(0.95, sum by (le, route) (rate(chipinspect_http_duration_seconds_bucket[5m])))", "legendFormat": "{{route}}", "refId": "A"}]},
+    {"id": 6, "type": "timeseries", "title": "Predicted outcomes / second (not ground-truth yield)", "gridPos": {"h": 8, "w": 12, "x": 12, "y": 5}, "datasource": {"type": "prometheus", "uid": "chipinspect-prometheus"}, "targets": [{"expr": "sum by (mode, outcome) (rate(chipinspect_inspections_total[5m]))", "legendFormat": "{{mode}} / {{outcome}}", "refId": "A"}]},
+    {"id": 7, "type": "timeseries", "title": "Predicted defects by class", "gridPos": {"h": 8, "w": 12, "x": 0, "y": 13}, "datasource": {"type": "prometheus", "uid": "chipinspect-prometheus"}, "targets": [{"expr": "sum by (class_name) (rate(chipinspect_defects_total[5m]))", "legendFormat": "{{class_name}}", "refId": "A"}]},
+    {"id": 8, "type": "timeseries", "title": "Inference mean duration (seconds)", "gridPos": {"h": 8, "w": 12, "x": 12, "y": 13}, "datasource": {"type": "prometheus", "uid": "chipinspect-prometheus"}, "targets": [{"expr": "sum by (mode) (rate(chipinspect_inference_seconds_sum[5m])) / sum by (mode) (rate(chipinspect_inference_seconds_count[5m]))", "legendFormat": "{{mode}}", "refId": "A"}]}
+  ]
+}

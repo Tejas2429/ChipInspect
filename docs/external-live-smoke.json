@@ -1,0 +1,30 @@
+{
+  "server": "http://127.0.0.1:8017",
+  "validation_images": 10,
+  "real_yolo_detections": 51,
+  "clean_validation_images": 10,
+  "clean_without_detections": 10,
+  "validation_ids": [
+    "13000000",
+    "13000024",
+    "13000048",
+    "13000072",
+    "13000096",
+    "13000120",
+    "13000144",
+    "13000168",
+    "13000192",
+    "44000081"
+  ],
+  "api_end_to_end_latency": {
+    "p50_ms": 1834.0171999989252,
+    "p95_ms": 2581.077290001849,
+    "mean_ms": 1663.7432299998181,
+    "samples": 10
+  },
+  "concurrency": 3,
+  "concurrent_successes": 3,
+  "reference_differences": 20,
+  "image_review_export_bad_upload_metrics": "passed",
+  "example_inspection_id": "8bd38c1e-31f9-4701-b791-d242357cbcf4"
+}

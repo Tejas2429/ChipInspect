@@ -1,0 +1,7 @@
+apiVersion: 1
+providers:
+  - name: ChipInspect
+    folder: ChipInspect
+    type: file
+    options:
+      path: /var/lib/grafana/dashboards

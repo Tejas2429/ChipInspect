@@ -1,0 +1,17 @@
+{
+  "method": "ResNet18 layer2 random patch bank",
+  "split": "test",
+  "pairs": 500,
+  "image_auroc": 0.50488,
+  "sampled_pixel_auroc_paired_difference_proxy": 0.7337413666115273,
+  "defective_image_recall": 0.028,
+  "clean_template_false_reject_rate_proxy": 0.028,
+  "threshold": 3.2819994735717772,
+  "pixel_samples": 1024000,
+  "limitations": [
+    "PCB normal templates, not an MVTec/transistor benchmark.",
+    "Pixel labels are derived from aligned reference differences, not official segmentation masks.",
+    "Normal templates are curated proxies and source-board overlap may remain.",
+    "Threshold selected on normal validation examples only; random patch bank is not full PatchCore."
+  ]
+}

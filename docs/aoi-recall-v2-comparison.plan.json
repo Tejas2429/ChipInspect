@@ -1,0 +1,11 @@
+{
+  "versions": {
+    "current_aoi": "yolo-pcb-df7f61d4fbe3-pd6c47c75",
+    "candidate": "yolo-pcb-df7f61d4fbe3-p825a27b9"
+  },
+  "manifest_sha256": "00636ce57afcd939cd899adf0e579b9abfaab9af03cbec9992e6ecf62ce24b21",
+  "candidate_metadata_sha256": "eef28a5a8cf5cc9f039bffddbefe3dda81c8b3f866ee44f275b718d7d936d1bd",
+  "baseline_metadata_sha256": "5f19ab6820b69f707cbab82a41f2512a0d0cfbd7b1b3152ccc345648f5bafa13",
+  "fresh_acceptance": "Deploy only if paired fresh recall strictly improves and FP boxes, FP-flagged full images and ROI proxy flags each do not exceed frozen baseline. A failure is reported without tuning on test.",
+  "limits": "Same AOI collection; physical board identities unknown. No verified clean boards. ROI negatives are annotation-free proxies, not production clean-board FPR. Five supported classes only; manual review remains mandatory."
+}

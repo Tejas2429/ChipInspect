@@ -1,0 +1,22 @@
+{
+  "candidates": [
+    "restore_bn",
+    "restore_backbone_bn",
+    "blend_quarter"
+  ],
+  "operations": "Restore all BN buffers, restore backbone BN buffers (modules 0-9), or average 75% accepted / 25% fine-tuned floating tensors; keep accepted integer buffers. No new data fitting. Same frozen verifier.",
+  "selection": "Use existing 1024-full/412-ROI validation and 100 VisA PCB1/2 development normals only. Search class thresholds at FP budget factors .65, .8, 1; stop at first factor with TP above accepted baseline. Require no increase in FP boxes, FP images, ROI flags or clean-development flags. Freeze exactly one winner before final inference. If none qualifies, report best feasible candidate as rejected.",
+  "final_gate": "Higher TP and no increase in FP boxes, FP images, ROI flags, or new VisA normal flags. No final-set tuning. Keep current installed bundle if any gate fails.",
+  "freshness": "All remaining never-used adaptation groups, excluding every prior AOI train/validation/test and original selected external tests. Same AOI collection, physical board identity unavailable. New VisA PCB3/4 images exclude the prior 200 images; external domain only.",
+  "baseline_metadata_sha256": "fd457e523f10a08a9eb13122c57c18a1fd365a9eb43c6e26b7297614508fa749",
+  "failed_weights_sha256": "c217b1ed59e32fffa078b677774508b43454bfe84fae396346fe6ab524c307d7",
+  "prior_manifest_sha256": {
+    "data\\aoi\\manifest.json": "8de0f772f4733a7a81619ee9485a82374426c9464fee42e1b708e51dfda071af",
+    "data\\aoi_next_batch\\manifest.json": "ecf64f1b55c27904ca44a01ab8749c8b4a48bed34fe78d3dc4d29dc4b0913706",
+    "data\\aoi_recall_v2\\manifest.json": "00636ce57afcd939cd899adf0e579b9abfaab9af03cbec9992e6ecf62ce24b21",
+    "data\\aoi_verifier_v3\\manifest.json": "36f83df4a6943697ab7c6ca407c4130f30f7d9b659a3b18e44dd723c17125a72"
+  },
+  "source_manifest_sha256": "628ed1a3277a6996f8e2169bd9443219a1a4c091bb2be041da6ba8b0eb5c3301",
+  "fresh_full_images": 492,
+  "roi_proxies": 199
+}

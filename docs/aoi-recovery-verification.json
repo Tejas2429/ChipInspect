@@ -1,0 +1,25 @@
+{
+  "pytest_passed": 82,
+  "ruff": "passed",
+  "current_metadata_sha256": "fd457e523f10a08a9eb13122c57c18a1fd365a9eb43c6e26b7297614508fa749",
+  "baseline_metadata_sha256": "fd457e523f10a08a9eb13122c57c18a1fd365a9eb43c6e26b7297614508fa749",
+  "current_weights_sha256": "df7f61d4fbe3b21ade2d8bf4161935ccb1295edc1238a613ca2ee3460d4253aa",
+  "baseline_weights_sha256": "df7f61d4fbe3b21ade2d8bf4161935ccb1295edc1238a613ca2ee3460d4253aa",
+  "first_candidate_accepted": false,
+  "second_candidate_accepted": false,
+  "promotion": "not attempted; acceptance gates failed",
+  "report": "docs/AOI_REGRESSION_RECOVERY.md",
+  "current_model_live_verification": {
+    "ready": true,
+    "real_model_positive_uploads": 3,
+    "model_version": "yolo-pcb-df7f61d4fbe3-p2c418f45",
+    "batch_exports_history_images_review_bad_upload_metrics": "passed",
+    "aoi_ui_inspect_history_system": "passed",
+    "inspection_ids": [
+      "98c530f1-dd22-48c0-af8c-09f3b90bc15f",
+      "8e45decd-9db3-4260-85bd-cc08f60b7aa1",
+      "7234c08b-893c-4e69-89be-9142cc50071c"
+    ]
+  },
+  "live_report_sha256": "483ec137499721e2e1aa0f5e5e9d1eb66d7b0818815f9edcf160606ebfe3eff3"
+}

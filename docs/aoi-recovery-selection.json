@@ -1,0 +1,1633 @@
+{
+  "selected": {
+    "mode": "refreshed_fusion_25",
+    "factor": 1.0,
+    "thresholds": [
+      0.675,
+      0.725,
+      0.6,
+      0.65,
+      0.7,
+      1.0
+    ],
+    "metrics": {
+      "tp": 419,
+      "fp": 46,
+      "fn": 695,
+      "precision": 0.9010752688172043,
+      "recall": 0.3761220825852783,
+      "f1": 0.5307156428119063,
+      "f2": 0.4257264783580574,
+      "images": 1024,
+      "shared_positive_images": 611,
+      "verified_clean_images": 0,
+      "clean_false_alarm_rate": null,
+      "false_boxes_per_image": 0.044921875,
+      "shared_positive_unflagged_rate": 0.4500818330605565,
+      "unscored_model_class_predictions": 0,
+      "fp_flagged_full_images": 39,
+      "roi_proxy_images": 412,
+      "roi_proxy_flags": 0,
+      "roi_proxy_flag_rate": 0.0
+    },
+    "clean": {
+      "images": 100,
+      "flagged_images": 0,
+      "false_boxes": 0,
+      "false_alarm_rate": 0.0,
+      "wilson_95_interval": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+    }
+  },
+  "validation_gain": true,
+  "baseline": {
+    "tp": 409,
+    "fp": 46,
+    "fn": 705,
+    "precision": 0.8989010989010989,
+    "recall": 0.36714542190305205,
+    "f1": 0.521351179094965,
+    "f2": 0.41641213602117694,
+    "images": 1024,
+    "shared_positive_images": 611,
+    "verified_clean_images": 0,
+    "clean_false_alarm_rate": null,
+    "false_boxes_per_image": 0.044921875,
+    "shared_positive_unflagged_rate": 0.4451718494271686,
+    "unscored_model_class_predictions": 0,
+    "fp_flagged_full_images": 40,
+    "roi_proxy_images": 412,
+    "roi_proxy_flags": 0,
+    "roi_proxy_flag_rate": 0.0
+  },
+  "baseline_clean": {
+    "images": 100,
+    "flagged_images": 0,
+    "false_boxes": 0,
+    "false_alarm_rate": 0.0,
+    "wilson_95_interval": [
+      3.469446951953614e-18,
+      0.03699349820698568
+    ],
+    "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+  },
+  "trials": [
+    {
+      "mode": "restore_bn",
+      "factor": 0.65,
+      "thresholds": [
+        1.0,
+        0.525,
+        0.2,
+        0.625,
+        1.0,
+        1.0
+      ],
+      "metrics": {
+        "tp": 40,
+        "fp": 29,
+        "fn": 1074,
+        "precision": 0.5797101449275363,
+        "recall": 0.03590664272890485,
+        "f1": 0.06762468300929839,
+        "f2": 0.04419889502762431,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.0283203125,
+        "shared_positive_unflagged_rate": 0.8968903436988543,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 26,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "restore_backbone_bn",
+      "factor": 0.65,
+      "thresholds": [
+        0.475,
+        0.325,
+        0.375,
+        0.6,
+        0.55,
+        1.0
+      ],
+      "metrics": {
+        "tp": 161,
+        "fp": 26,
+        "fn": 953,
+        "precision": 0.8609625668449198,
+        "recall": 0.144524236983842,
+        "f1": 0.24750192159877016,
+        "f2": 0.17337928063751884,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.025390625,
+        "shared_positive_unflagged_rate": 0.7266775777414075,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 26,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "blend_quarter",
+      "factor": 0.65,
+      "thresholds": [
+        0.65,
+        0.875,
+        0.575,
+        0.6,
+        0.575,
+        1.0
+      ],
+      "metrics": {
+        "tp": 308,
+        "fp": 26,
+        "fn": 806,
+        "precision": 0.9221556886227545,
+        "recall": 0.2764811490125673,
+        "f1": 0.425414364640884,
+        "f2": 0.3215031315240084,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.025390625,
+        "shared_positive_unflagged_rate": 0.5564648117839607,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 26,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "corrected_warmup",
+      "factor": 0.65,
+      "thresholds": [
+        0.825,
+        0.75,
+        0.525,
+        0.55,
+        0.575,
+        1.0
+      ],
+      "metrics": {
+        "tp": 254,
+        "fp": 29,
+        "fn": 860,
+        "precision": 0.8975265017667845,
+        "recall": 0.22800718132854578,
+        "f1": 0.36363636363636365,
+        "f2": 0.2679890272209327,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.0283203125,
+        "shared_positive_unflagged_rate": 0.6415711947626841,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 26,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "refreshed_verifier",
+      "factor": 0.65,
+      "thresholds": [
+        0.675,
+        0.8,
+        0.525,
+        0.575,
+        0.575,
+        1.0
+      ],
+      "metrics": {
+        "tp": 341,
+        "fp": 29,
+        "fn": 773,
+        "precision": 0.9216216216216216,
+        "recall": 0.30610412926391384,
+        "f1": 0.45956873315363883,
+        "f2": 0.35329465395772897,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.0283203125,
+        "shared_positive_unflagged_rate": 0.5220949263502455,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 25,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "accepted_fusion_25",
+      "factor": 0.65,
+      "thresholds": [
+        0.7,
+        0.85,
+        0.65,
+        0.65,
+        0.7,
+        1.0
+      ],
+      "metrics": {
+        "tp": 357,
+        "fp": 29,
+        "fn": 757,
+        "precision": 0.9248704663212435,
+        "recall": 0.32046678635547576,
+        "f1": 0.476,
+        "f2": 0.36864931846344484,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.0283203125,
+        "shared_positive_unflagged_rate": 0.5204582651391162,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 26,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "accepted_fusion_75",
+      "factor": 0.65,
+      "thresholds": [
+        0.575,
+        0.775,
+        0.475,
+        0.5,
+        0.575,
+        1.0
+      ],
+      "metrics": {
+        "tp": 325,
+        "fp": 29,
+        "fn": 789,
+        "precision": 0.9180790960451978,
+        "recall": 0.2917414721723519,
+        "f1": 0.4427792915531336,
+        "f2": 0.3378378378378379,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.0283203125,
+        "shared_positive_unflagged_rate": 0.5319148936170213,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 26,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "refreshed_fusion_25",
+      "factor": 0.65,
+      "thresholds": [
+        0.775,
+        0.8,
+        0.6,
+        0.675,
+        0.675,
+        1.0
+      ],
+      "metrics": {
+        "tp": 359,
+        "fp": 29,
+        "fn": 755,
+        "precision": 0.9252577319587629,
+        "recall": 0.322262118491921,
+        "f1": 0.47802929427430096,
+        "f2": 0.37056151940545,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.0283203125,
+        "shared_positive_unflagged_rate": 0.513911620294599,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 26,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "refreshed_fusion_75",
+      "factor": 0.65,
+      "thresholds": [
+        0.65,
+        0.675,
+        0.45,
+        0.5,
+        0.575,
+        1.0
+      ],
+      "metrics": {
+        "tp": 325,
+        "fp": 29,
+        "fn": 789,
+        "precision": 0.9180790960451978,
+        "recall": 0.2917414721723519,
+        "f1": 0.4427792915531336,
+        "f2": 0.3378378378378379,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.0283203125,
+        "shared_positive_unflagged_rate": 0.5417348608837971,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 26,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "pooled_fusion_25",
+      "factor": 0.65,
+      "thresholds": [
+        0.775,
+        0.775,
+        0.625,
+        0.675,
+        0.675,
+        1.0
+      ],
+      "metrics": {
+        "tp": 357,
+        "fp": 28,
+        "fn": 757,
+        "precision": 0.9272727272727272,
+        "recall": 0.32046678635547576,
+        "f1": 0.47631754503002005,
+        "f2": 0.36872546994422645,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.02734375,
+        "shared_positive_unflagged_rate": 0.5237315875613748,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 26,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "pooled_fusion_50",
+      "factor": 0.65,
+      "thresholds": [
+        0.675,
+        0.725,
+        0.55,
+        0.575,
+        0.6,
+        1.0
+      ],
+      "metrics": {
+        "tp": 342,
+        "fp": 28,
+        "fn": 772,
+        "precision": 0.9243243243243243,
+        "recall": 0.30700179533213645,
+        "f1": 0.46091644204851745,
+        "f2": 0.35433070866141736,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.02734375,
+        "shared_positive_unflagged_rate": 0.5286415711947627,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 26,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "pooled_fusion_75",
+      "factor": 0.65,
+      "thresholds": [
+        0.625,
+        0.775,
+        0.425,
+        0.5,
+        0.575,
+        1.0
+      ],
+      "metrics": {
+        "tp": 322,
+        "fp": 28,
+        "fn": 792,
+        "precision": 0.92,
+        "recall": 0.289048473967684,
+        "f1": 0.43989071038251365,
+        "f2": 0.3349979192675822,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.02734375,
+        "shared_positive_unflagged_rate": 0.5368248772504092,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 25,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "restore_bn",
+      "factor": 0.8,
+      "thresholds": [
+        1.0,
+        1.0,
+        0.2,
+        0.6,
+        1.0,
+        1.0
+      ],
+      "metrics": {
+        "tp": 42,
+        "fp": 34,
+        "fn": 1072,
+        "precision": 0.5526315789473685,
+        "recall": 0.03770197486535009,
+        "f1": 0.07058823529411765,
+        "f2": 0.04633715798764343,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.033203125,
+        "shared_positive_unflagged_rate": 0.8854337152209493,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 31,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "restore_backbone_bn",
+      "factor": 0.8,
+      "thresholds": [
+        0.475,
+        0.2,
+        0.375,
+        0.575,
+        0.55,
+        1.0
+      ],
+      "metrics": {
+        "tp": 170,
+        "fp": 33,
+        "fn": 944,
+        "precision": 0.8374384236453202,
+        "recall": 0.1526032315978456,
+        "f1": 0.258162490508732,
+        "f2": 0.18244258424554624,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.0322265625,
+        "shared_positive_unflagged_rate": 0.7054009819967266,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 31,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "blend_quarter",
+      "factor": 0.8,
+      "thresholds": [
+        0.65,
+        0.825,
+        0.525,
+        0.6,
+        0.575,
+        1.0
+      ],
+      "metrics": {
+        "tp": 338,
+        "fp": 33,
+        "fn": 776,
+        "precision": 0.9110512129380054,
+        "recall": 0.30341113105924594,
+        "f1": 0.4552188552188552,
+        "f2": 0.35011394240729227,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.0322265625,
+        "shared_positive_unflagged_rate": 0.513911620294599,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 31,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "corrected_warmup",
+      "factor": 0.8,
+      "thresholds": [
+        0.6,
+        0.75,
+        0.525,
+        0.55,
+        0.6,
+        1.0
+      ],
+      "metrics": {
+        "tp": 295,
+        "fp": 35,
+        "fn": 819,
+        "precision": 0.8939393939393939,
+        "recall": 0.26481149012567323,
+        "f1": 0.40858725761772857,
+        "f2": 0.30819055578771415,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.0341796875,
+        "shared_positive_unflagged_rate": 0.5793780687397708,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 32,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "refreshed_verifier",
+      "factor": 0.8,
+      "thresholds": [
+        0.6,
+        0.775,
+        0.525,
+        0.575,
+        0.575,
+        1.0
+      ],
+      "metrics": {
+        "tp": 369,
+        "fp": 36,
+        "fn": 745,
+        "precision": 0.9111111111111111,
+        "recall": 0.33123877917414724,
+        "f1": 0.48584595128373936,
+        "f2": 0.3795515326064596,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.03515625,
+        "shared_positive_unflagged_rate": 0.4828150572831424,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 32,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "accepted_fusion_25",
+      "factor": 0.8,
+      "thresholds": [
+        0.75,
+        0.85,
+        0.6,
+        0.65,
+        0.675,
+        1.0
+      ],
+      "metrics": {
+        "tp": 379,
+        "fp": 36,
+        "fn": 735,
+        "precision": 0.9132530120481928,
+        "recall": 0.3402154398563734,
+        "f1": 0.49574885546108566,
+        "f2": 0.3890371586943133,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.03515625,
+        "shared_positive_unflagged_rate": 0.4828150572831424,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 32,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "accepted_fusion_75",
+      "factor": 0.8,
+      "thresholds": [
+        0.475,
+        0.775,
+        0.475,
+        0.5,
+        0.575,
+        1.0
+      ],
+      "metrics": {
+        "tp": 356,
+        "fp": 36,
+        "fn": 758,
+        "precision": 0.9081632653061225,
+        "recall": 0.31956912028725315,
+        "f1": 0.47277556440903057,
+        "f2": 0.36716171617161714,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.03515625,
+        "shared_positive_unflagged_rate": 0.49263502454991814,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 32,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "refreshed_fusion_25",
+      "factor": 0.8,
+      "thresholds": [
+        0.675,
+        0.8,
+        0.6,
+        0.675,
+        0.7,
+        1.0
+      ],
+      "metrics": {
+        "tp": 386,
+        "fp": 35,
+        "fn": 728,
+        "precision": 0.9168646080760094,
+        "recall": 0.3464991023339318,
+        "f1": 0.5029315960912053,
+        "f2": 0.39573508304285415,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.0341796875,
+        "shared_positive_unflagged_rate": 0.4828150572831424,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 31,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "refreshed_fusion_75",
+      "factor": 0.8,
+      "thresholds": [
+        0.6,
+        0.75,
+        0.45,
+        0.475,
+        0.575,
+        1.0
+      ],
+      "metrics": {
+        "tp": 351,
+        "fp": 36,
+        "fn": 763,
+        "precision": 0.9069767441860465,
+        "recall": 0.31508078994614,
+        "f1": 0.4676882078614258,
+        "f2": 0.36237869089407393,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.03515625,
+        "shared_positive_unflagged_rate": 0.49754500818330605,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 31,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "pooled_fusion_25",
+      "factor": 0.8,
+      "thresholds": [
+        0.725,
+        0.725,
+        0.625,
+        0.675,
+        0.675,
+        1.0
+      ],
+      "metrics": {
+        "tp": 385,
+        "fp": 35,
+        "fn": 729,
+        "precision": 0.9166666666666666,
+        "recall": 0.34560143626570916,
+        "f1": 0.5019556714471969,
+        "f2": 0.39479081214109923,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.0341796875,
+        "shared_positive_unflagged_rate": 0.49427168576104746,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 32,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "pooled_fusion_50",
+      "factor": 0.8,
+      "thresholds": [
+        0.675,
+        0.7,
+        0.55,
+        0.55,
+        0.6,
+        1.0
+      ],
+      "metrics": {
+        "tp": 370,
+        "fp": 36,
+        "fn": 744,
+        "precision": 0.9113300492610837,
+        "recall": 0.33213644524236985,
+        "f1": 0.48684210526315796,
+        "f2": 0.38050185109008644,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.03515625,
+        "shared_positive_unflagged_rate": 0.502454991816694,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 30,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "pooled_fusion_75",
+      "factor": 0.8,
+      "thresholds": [
+        0.6,
+        0.775,
+        0.45,
+        0.475,
+        0.575,
+        1.0
+      ],
+      "metrics": {
+        "tp": 348,
+        "fp": 36,
+        "fn": 766,
+        "precision": 0.90625,
+        "recall": 0.3123877917414722,
+        "f1": 0.46461949265687585,
+        "f2": 0.359504132231405,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.03515625,
+        "shared_positive_unflagged_rate": 0.502454991816694,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 31,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "restore_bn",
+      "factor": 1.0,
+      "thresholds": [
+        1.0,
+        1.0,
+        0.2,
+        0.575,
+        1.0,
+        1.0
+      ],
+      "metrics": {
+        "tp": 46,
+        "fp": 42,
+        "fn": 1068,
+        "precision": 0.5227272727272727,
+        "recall": 0.04129263913824058,
+        "f1": 0.07653910149750418,
+        "f2": 0.050616197183098594,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.041015625,
+        "shared_positive_unflagged_rate": 0.8657937806873978,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 39,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "restore_backbone_bn",
+      "factor": 1.0,
+      "thresholds": [
+        0.475,
+        0.3,
+        0.375,
+        0.575,
+        0.5,
+        1.0
+      ],
+      "metrics": {
+        "tp": 188,
+        "fp": 41,
+        "fn": 926,
+        "precision": 0.8209606986899564,
+        "recall": 0.1687612208258528,
+        "f1": 0.2799702159344751,
+        "f2": 0.20064034151547494,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.0400390625,
+        "shared_positive_unflagged_rate": 0.6808510638297872,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 40,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "blend_quarter",
+      "factor": 1.0,
+      "thresholds": [
+        0.55,
+        0.875,
+        0.5,
+        0.6,
+        0.575,
+        1.0
+      ],
+      "metrics": {
+        "tp": 382,
+        "fp": 45,
+        "fn": 732,
+        "precision": 0.8946135831381733,
+        "recall": 0.34290843806104127,
+        "f1": 0.49578195976638545,
+        "f2": 0.3911529797255785,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.0439453125,
+        "shared_positive_unflagged_rate": 0.45990180032733224,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 40,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "corrected_warmup",
+      "factor": 1.0,
+      "thresholds": [
+        0.575,
+        0.75,
+        0.5,
+        0.525,
+        0.575,
+        1.0
+      ],
+      "metrics": {
+        "tp": 334,
+        "fp": 46,
+        "fn": 780,
+        "precision": 0.8789473684210526,
+        "recall": 0.2998204667863555,
+        "f1": 0.4471218206157966,
+        "f2": 0.34532671629445827,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.044921875,
+        "shared_positive_unflagged_rate": 0.5220949263502455,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 40,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "refreshed_verifier",
+      "factor": 1.0,
+      "thresholds": [
+        0.575,
+        0.775,
+        0.55,
+        0.525,
+        0.6,
+        1.0
+      ],
+      "metrics": {
+        "tp": 410,
+        "fp": 46,
+        "fn": 704,
+        "precision": 0.8991228070175439,
+        "recall": 0.36804308797127466,
+        "f1": 0.5222929936305732,
+        "f2": 0.4173452768729641,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.044921875,
+        "shared_positive_unflagged_rate": 0.44680851063829785,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 40,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "accepted_fusion_25",
+      "factor": 1.0,
+      "thresholds": [
+        0.7,
+        0.75,
+        0.6,
+        0.65,
+        0.7,
+        1.0
+      ],
+      "metrics": {
+        "tp": 416,
+        "fp": 46,
+        "fn": 698,
+        "precision": 0.9004329004329005,
+        "recall": 0.3734290843806104,
+        "f1": 0.5279187817258884,
+        "f2": 0.42293615290768605,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.044921875,
+        "shared_positive_unflagged_rate": 0.45499181669394434,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 40,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "accepted_fusion_75",
+      "factor": 1.0,
+      "thresholds": [
+        0.475,
+        0.775,
+        0.45,
+        0.475,
+        0.575,
+        1.0
+      ],
+      "metrics": {
+        "tp": 387,
+        "fp": 46,
+        "fn": 727,
+        "precision": 0.8937644341801386,
+        "recall": 0.3473967684021544,
+        "f1": 0.5003232062055591,
+        "f2": 0.39578645939865,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.044921875,
+        "shared_positive_unflagged_rate": 0.4533551554828151,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 40,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "refreshed_fusion_25",
+      "factor": 1.0,
+      "thresholds": [
+        0.675,
+        0.725,
+        0.6,
+        0.65,
+        0.7,
+        1.0
+      ],
+      "metrics": {
+        "tp": 419,
+        "fp": 46,
+        "fn": 695,
+        "precision": 0.9010752688172043,
+        "recall": 0.3761220825852783,
+        "f1": 0.5307156428119063,
+        "f2": 0.4257264783580574,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.044921875,
+        "shared_positive_unflagged_rate": 0.4500818330605565,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 39,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "refreshed_fusion_75",
+      "factor": 1.0,
+      "thresholds": [
+        0.5,
+        0.75,
+        0.425,
+        0.475,
+        0.575,
+        1.0
+      ],
+      "metrics": {
+        "tp": 387,
+        "fp": 45,
+        "fn": 727,
+        "precision": 0.8958333333333334,
+        "recall": 0.3473967684021544,
+        "f1": 0.500646830530401,
+        "f2": 0.39586743044189854,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.0439453125,
+        "shared_positive_unflagged_rate": 0.45499181669394434,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 40,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "pooled_fusion_25",
+      "factor": 1.0,
+      "thresholds": [
+        0.725,
+        0.725,
+        0.6,
+        0.65,
+        0.675,
+        1.0
+      ],
+      "metrics": {
+        "tp": 413,
+        "fp": 46,
+        "fn": 701,
+        "precision": 0.8997821350762527,
+        "recall": 0.37073608617594256,
+        "f1": 0.5251112523839797,
+        "f2": 0.4201424211597151,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.044921875,
+        "shared_positive_unflagged_rate": 0.45990180032733224,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 40,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "pooled_fusion_50",
+      "factor": 1.0,
+      "thresholds": [
+        0.575,
+        0.7,
+        0.55,
+        0.55,
+        0.6,
+        1.0
+      ],
+      "metrics": {
+        "tp": 404,
+        "fp": 45,
+        "fn": 710,
+        "precision": 0.8997772828507795,
+        "recall": 0.362657091561939,
+        "f1": 0.5169545745361485,
+        "f2": 0.4118246687054027,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.0439453125,
+        "shared_positive_unflagged_rate": 0.4582651391162029,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 39,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    },
+    {
+      "mode": "pooled_fusion_75",
+      "factor": 1.0,
+      "thresholds": [
+        0.475,
+        0.775,
+        0.425,
+        0.475,
+        0.575,
+        1.0
+      ],
+      "metrics": {
+        "tp": 393,
+        "fp": 46,
+        "fn": 721,
+        "precision": 0.8952164009111617,
+        "recall": 0.3527827648114901,
+        "f1": 0.5061171925305858,
+        "f2": 0.4014300306435138,
+        "images": 1024,
+        "shared_positive_images": 611,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.044921875,
+        "shared_positive_unflagged_rate": 0.44680851063829785,
+        "unscored_model_class_predictions": 0,
+        "fp_flagged_full_images": 40,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+        "roi_proxy_flag_rate": 0.0
+      },
+      "clean": {
+        "images": 100,
+        "flagged_images": 0,
+        "false_boxes": 0,
+        "false_alarm_rate": 0.0,
+        "wilson_95_interval": [
+          3.469446951953614e-18,
+          0.03699349820698568
+        ],
+        "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+      }
+    }
+  ],
+  "candidate_metadata_sha256": "b1bb5e077875bf71535ba471e8dac8aad7f017421bac7aa1b11e678a123311e4",
+  "manifest_sha256": "10f20599b1177787af940ddbf600360b097eddae05ccf9b36d17fccf6be76f5c",
+  "clean_manifest_sha256": "22fbd6b6fd32fd24f5f865249589cdc8b7575cf752e6fb78676b03ff8010c5fd",
+  "warmup_amendment_sha256": "d0d723c8c0a69af4ccc17354da650c184198e949d6898e3fa93a5dcab86a0932",
+  "verifier_amendment_sha256": "dae94a95ab4178b4c08d13a61e1a0ab21202536e7b8389260c9d1c1b15010500",
+  "fusion_amendment_sha256": "1d6fbe3c76eedf003ddea82dd4ba9cdcf72b04c6a5b5d6d8bdec6e2c026c090c"
+}

@@ -1,0 +1,12 @@
+{
+  "manifest_sha256": "dc1d3f6c8e81bc06acddbb699818d15c2be6902a8aa1b983d7691bb188281650",
+  "candidate_metadata_sha256": "dec20dfe0f28ffa8ed9500fa990444dbce19cef31cb55f4309299ed83baf6b63",
+  "baseline_metadata_sha256": "fd457e523f10a08a9eb13122c57c18a1fd365a9eb43c6e26b7297614508fa749",
+  "validation_gain": false,
+  "versions": {
+    "current": "yolo-pcb-df7f61d4fbe3-p2c418f45",
+    "fine_tuned": "yolo-pcb-c217b1ed59e3-p96bc4674"
+  },
+  "freshness": "AOI uses never-used adaptation groups excluding all prior fit/validation/test groups; VisA PCB3/4 normal images are disjoint from development PCB1/2; neither was scored before selection",
+  "limits": "Same-source AOI holdout with unknown physical board identity; external VisA normal-image FPR is not target-camera clean-board FPR. Five defect classes only."
+}

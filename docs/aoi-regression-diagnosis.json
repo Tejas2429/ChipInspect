@@ -1,0 +1,478 @@
+{
+  "label_audit": {
+    "images": 3274,
+    "boxes_checked": 4479,
+    "maximum_roundtrip_error_pixels": 2.842170943040401e-14,
+    "class_map_correct": true,
+    "source_image_hashes_match": true
+  },
+  "validation": {
+    "accepted": {
+      "cache_sha256": "c6726be96a7fe9efe11531af4ddeac9d8087a79ab5aa75e065c4effac9834bce",
+      "gt": 1114,
+      "covered_gt_at_raw_floor": 822,
+      "mean_best_correct_detector_score": 0.41126444745455343,
+      "one_to_one_raw_counts": {
+        "tp": 822,
+        "fp": 1564,
+        "fn": 292
+      },
+      "raw_average_precision": {
+        "map50": 0.6149207163862217,
+        "map50_95": 0.24163264438845033,
+        "per_class": {
+          "0": {
+            "ap50": 0.6643665533578397,
+            "ap50_95": 0.2517754712631685
+          },
+          "1": {
+            "ap50": 0.6216617053287127,
+            "ap50_95": 0.27735501063845913
+          },
+          "2": {
+            "ap50": 0.5304582511606011,
+            "ap50_95": 0.18767582404467528
+          },
+          "3": {
+            "ap50": 0.5256141662840809,
+            "ap50_95": 0.16900150932271543
+          },
+          "4": {
+            "ap50": 0.732502905799874,
+            "ap50_95": 0.32235540667323354
+          }
+        },
+        "method": "101-point interpolated AP, confidence-ranked greedy box matching, IoU 0.50:0.05:0.95, shared detector proposal floor 0.05, max 300 proposals/image; not the previous Ultralytics evaluator"
+      },
+      "verified_average_precision": {
+        "map50": 0.6392263697067777,
+        "map50_95": 0.2517087971902644,
+        "per_class": {
+          "0": {
+            "ap50": 0.6762754870156311,
+            "ap50_95": 0.25643481585874583
+          },
+          "1": {
+            "ap50": 0.6444009936912793,
+            "ap50_95": 0.28449390076990544
+          },
+          "2": {
+            "ap50": 0.5555383742666287,
+            "ap50_95": 0.198338593627119
+          },
+          "3": {
+            "ap50": 0.568677764737262,
+            "ap50_95": 0.182851763049748
+          },
+          "4": {
+            "ap50": 0.7512392288230877,
+            "ap50_95": 0.3364249126458037
+          }
+        },
+        "method": "101-point interpolated AP, confidence-ranked greedy box matching, IoU 0.50:0.05:0.95, shared detector proposal floor 0.05, max 300 proposals/image; not the previous Ultralytics evaluator"
+      }
+    },
+    "failed": {
+      "cache_sha256": "7e56a69b5751ecf1e33fff17888e1eff43c9751266e5a78778c32205aa892d79",
+      "gt": 1114,
+      "covered_gt_at_raw_floor": 821,
+      "mean_best_correct_detector_score": 0.33826715580837735,
+      "one_to_one_raw_counts": {
+        "tp": 821,
+        "fp": 1716,
+        "fn": 293
+      },
+      "raw_average_precision": {
+        "map50": 0.6006016803726747,
+        "map50_95": 0.23427139809523048,
+        "per_class": {
+          "0": {
+            "ap50": 0.6983532384983586,
+            "ap50_95": 0.28045089959123415
+          },
+          "1": {
+            "ap50": 0.6385108361881758,
+            "ap50_95": 0.2565166791806087
+          },
+          "2": {
+            "ap50": 0.5150652528542693,
+            "ap50_95": 0.16605061759665188
+          },
+          "3": {
+            "ap50": 0.4914198861718847,
+            "ap50_95": 0.15823067179614045
+          },
+          "4": {
+            "ap50": 0.6596591881506849,
+            "ap50_95": 0.3101081223115176
+          }
+        },
+        "method": "101-point interpolated AP, confidence-ranked greedy box matching, IoU 0.50:0.05:0.95, shared detector proposal floor 0.05, max 300 proposals/image; not the previous Ultralytics evaluator"
+      },
+      "verified_average_precision": {
+        "map50": 0.6208940135689774,
+        "map50_95": 0.2410948262541155,
+        "per_class": {
+          "0": {
+            "ap50": 0.7027372434091395,
+            "ap50_95": 0.2827904311536298
+          },
+          "1": {
+            "ap50": 0.64729555414063,
+            "ap50_95": 0.2570991072720854
+          },
+          "2": {
+            "ap50": 0.5356452860541822,
+            "ap50_95": 0.17355606305719526
+          },
+          "3": {
+            "ap50": 0.5362417133993596,
+            "ap50_95": 0.17399856180408094
+          },
+          "4": {
+            "ap50": 0.682550270841576,
+            "ap50_95": 0.3180299679835858
+          }
+        },
+        "method": "101-point interpolated AP, confidence-ranked greedy box matching, IoU 0.50:0.05:0.95, shared detector proposal floor 0.05, max 300 proposals/image; not the previous Ultralytics evaluator"
+      }
+    },
+    "restore_bn": {
+      "cache_sha256": "4c770da07642d656d24edfad57e02eb6431f4408216f860bcd0358388184bf26",
+      "gt": 1114,
+      "covered_gt_at_raw_floor": 184,
+      "mean_best_correct_detector_score": 0.17890193359926343,
+      "one_to_one_raw_counts": {
+        "tp": 184,
+        "fp": 1022,
+        "fn": 930
+      },
+      "raw_average_precision": {
+        "map50": 0.03474435711899289,
+        "map50_95": 0.00977141119872379,
+        "per_class": {
+          "0": {
+            "ap50": 0.0,
+            "ap50_95": 0.0
+          },
+          "1": {
+            "ap50": 0.017781369973732065,
+            "ap50_95": 0.007126467748815699
+          },
+          "2": {
+            "ap50": 0.05879389796564796,
+            "ap50_95": 0.015431447461900064
+          },
+          "3": {
+            "ap50": 0.09714651765558444,
+            "ap50_95": 0.026299140782903185
+          },
+          "4": {
+            "ap50": 0.0,
+            "ap50_95": 0.0
+          }
+        },
+        "method": "101-point interpolated AP, confidence-ranked greedy box matching, IoU 0.50:0.05:0.95, shared detector proposal floor 0.05, max 300 proposals/image; not the previous Ultralytics evaluator"
+      },
+      "verified_average_precision": {
+        "map50": 0.03749259515485725,
+        "map50_95": 0.010055209246949203,
+        "per_class": {
+          "0": {
+            "ap50": 0.0,
+            "ap50_95": 0.0
+          },
+          "1": {
+            "ap50": 0.0147056998932976,
+            "ap50_95": 0.005645831500443277
+          },
+          "2": {
+            "ap50": 0.06462166459560936,
+            "ap50_95": 0.017254823368593165
+          },
+          "3": {
+            "ap50": 0.10813561128537928,
+            "ap50_95": 0.027375391365709583
+          },
+          "4": {
+            "ap50": 0.0,
+            "ap50_95": 0.0
+          }
+        },
+        "method": "101-point interpolated AP, confidence-ranked greedy box matching, IoU 0.50:0.05:0.95, shared detector proposal floor 0.05, max 300 proposals/image; not the previous Ultralytics evaluator"
+      }
+    },
+    "restore_backbone_bn": {
+      "cache_sha256": "ce1449244ff3f8f97d852e3de73b978fe5c3a8dcdb061e12888a2cb5da404625",
+      "gt": 1114,
+      "covered_gt_at_raw_floor": 531,
+      "mean_best_correct_detector_score": 0.2412499792789672,
+      "one_to_one_raw_counts": {
+        "tp": 531,
+        "fp": 1797,
+        "fn": 583
+      },
+      "raw_average_precision": {
+        "map50": 0.2931597834491309,
+        "map50_95": 0.10656295571066914,
+        "per_class": {
+          "0": {
+            "ap50": 0.3168813502484909,
+            "ap50_95": 0.09943388665457101
+          },
+          "1": {
+            "ap50": 0.10717910026296747,
+            "ap50_95": 0.045885838583858383
+          },
+          "2": {
+            "ap50": 0.32927309179493053,
+            "ap50_95": 0.09931555237240579
+          },
+          "3": {
+            "ap50": 0.22610835415037525,
+            "ap50_95": 0.07537304989238089
+          },
+          "4": {
+            "ap50": 0.4863570207888904,
+            "ap50_95": 0.21280645105012957
+          }
+        },
+        "method": "101-point interpolated AP, confidence-ranked greedy box matching, IoU 0.50:0.05:0.95, shared detector proposal floor 0.05, max 300 proposals/image; not the previous Ultralytics evaluator"
+      },
+      "verified_average_precision": {
+        "map50": 0.31756157565101156,
+        "map50_95": 0.11595965208775849,
+        "per_class": {
+          "0": {
+            "ap50": 0.3285163931230881,
+            "ap50_95": 0.10307148387510312
+          },
+          "1": {
+            "ap50": 0.10998867743917248,
+            "ap50_95": 0.04715909090909091
+          },
+          "2": {
+            "ap50": 0.3597659743685363,
+            "ap50_95": 0.11088064917143477
+          },
+          "3": {
+            "ap50": 0.26974623247273943,
+            "ap50_95": 0.09101310494983673
+          },
+          "4": {
+            "ap50": 0.5197906008515214,
+            "ap50_95": 0.22767393153332702
+          }
+        },
+        "method": "101-point interpolated AP, confidence-ranked greedy box matching, IoU 0.50:0.05:0.95, shared detector proposal floor 0.05, max 300 proposals/image; not the previous Ultralytics evaluator"
+      }
+    },
+    "blend_quarter": {
+      "cache_sha256": "60e2e6233c88206c7a96c7ff7fe60574ee3c4254ec7a65567244b0f76dd4c2c0",
+      "gt": 1114,
+      "covered_gt_at_raw_floor": 841,
+      "mean_best_correct_detector_score": 0.41574225731539527,
+      "one_to_one_raw_counts": {
+        "tp": 841,
+        "fp": 1698,
+        "fn": 273
+      },
+      "raw_average_precision": {
+        "map50": 0.6184160685437154,
+        "map50_95": 0.2466616083412358,
+        "per_class": {
+          "0": {
+            "ap50": 0.6971634194557345,
+            "ap50_95": 0.2663999665484835
+          },
+          "1": {
+            "ap50": 0.6182489086973166,
+            "ap50_95": 0.2734644857697189
+          },
+          "2": {
+            "ap50": 0.5319455439887514,
+            "ap50_95": 0.18749232356402679
+          },
+          "3": {
+            "ap50": 0.5453435527139496,
+            "ap50_95": 0.18282408803140657
+          },
+          "4": {
+            "ap50": 0.699378917862825,
+            "ap50_95": 0.32312717779254324
+          }
+        },
+        "method": "101-point interpolated AP, confidence-ranked greedy box matching, IoU 0.50:0.05:0.95, shared detector proposal floor 0.05, max 300 proposals/image; not the previous Ultralytics evaluator"
+      },
+      "verified_average_precision": {
+        "map50": 0.6390458645259569,
+        "map50_95": 0.2526641690488955,
+        "per_class": {
+          "0": {
+            "ap50": 0.7052677759327796,
+            "ap50_95": 0.2669561054149613
+          },
+          "1": {
+            "ap50": 0.6218572434731687,
+            "ap50_95": 0.2692406259719148
+          },
+          "2": {
+            "ap50": 0.5593723626893533,
+            "ap50_95": 0.1973162557622588
+          },
+          "3": {
+            "ap50": 0.5846828447276897,
+            "ap50_95": 0.19536547766635776
+          },
+          "4": {
+            "ap50": 0.7240490958067934,
+            "ap50_95": 0.3344423804289849
+          }
+        },
+        "method": "101-point interpolated AP, confidence-ranked greedy box matching, IoU 0.50:0.05:0.95, shared detector proposal floor 0.05, max 300 proposals/image; not the previous Ultralytics evaluator"
+      }
+    },
+    "corrected_warmup": {
+      "cache_sha256": "02a9fc9d2a5021630ff879755829aa964419ea45aa7322fea75dcc9ca653c021",
+      "gt": 1114,
+      "covered_gt_at_raw_floor": 857,
+      "mean_best_correct_detector_score": 0.36232106547146303,
+      "one_to_one_raw_counts": {
+        "tp": 857,
+        "fp": 1746,
+        "fn": 257
+      },
+      "raw_average_precision": {
+        "map50": 0.5903068210017641,
+        "map50_95": 0.23372348056295877,
+        "per_class": {
+          "0": {
+            "ap50": 0.6622641086332518,
+            "ap50_95": 0.28138274488150666
+          },
+          "1": {
+            "ap50": 0.5905024098224481,
+            "ap50_95": 0.2408077728651444
+          },
+          "2": {
+            "ap50": 0.5199696617734231,
+            "ap50_95": 0.17504297250081977
+          },
+          "3": {
+            "ap50": 0.5075423792181404,
+            "ap50_95": 0.14987842729311604
+          },
+          "4": {
+            "ap50": 0.6712555455615571,
+            "ap50_95": 0.32150548527420686
+          }
+        },
+        "method": "101-point interpolated AP, confidence-ranked greedy box matching, IoU 0.50:0.05:0.95, shared detector proposal floor 0.05, max 300 proposals/image; not the previous Ultralytics evaluator"
+      },
+      "verified_average_precision": {
+        "map50": 0.6252068723922108,
+        "map50_95": 0.24704958675330205,
+        "per_class": {
+          "0": {
+            "ap50": 0.6787682960353364,
+            "ap50_95": 0.28400800170668367
+          },
+          "1": {
+            "ap50": 0.622356411697602,
+            "ap50_95": 0.25402989512037116
+          },
+          "2": {
+            "ap50": 0.5453441771023627,
+            "ap50_95": 0.18329686585650484
+          },
+          "3": {
+            "ap50": 0.5592074640763482,
+            "ap50_95": 0.1653267079111426
+          },
+          "4": {
+            "ap50": 0.7203580130494046,
+            "ap50_95": 0.3485864631718078
+          }
+        },
+        "method": "101-point interpolated AP, confidence-ranked greedy box matching, IoU 0.50:0.05:0.95, shared detector proposal floor 0.05, max 300 proposals/image; not the previous Ultralytics evaluator"
+      }
+    },
+    "refreshed_verifier": {
+      "cache_sha256": "08f904d2c22c39078a0b891b4f2724b61facc2a67ad808b3f5105b0fed60005b",
+      "gt": 1114,
+      "covered_gt_at_raw_floor": 822,
+      "mean_best_correct_detector_score": 0.41126444745455343,
+      "one_to_one_raw_counts": {
+        "tp": 822,
+        "fp": 1564,
+        "fn": 292
+      },
+      "raw_average_precision": {
+        "map50": 0.6149207163862217,
+        "map50_95": 0.24163264438845033,
+        "per_class": {
+          "0": {
+            "ap50": 0.6643665533578397,
+            "ap50_95": 0.2517754712631685
+          },
+          "1": {
+            "ap50": 0.6216617053287127,
+            "ap50_95": 0.27735501063845913
+          },
+          "2": {
+            "ap50": 0.5304582511606011,
+            "ap50_95": 0.18767582404467528
+          },
+          "3": {
+            "ap50": 0.5256141662840809,
+            "ap50_95": 0.16900150932271543
+          },
+          "4": {
+            "ap50": 0.732502905799874,
+            "ap50_95": 0.32235540667323354
+          }
+        },
+        "method": "101-point interpolated AP, confidence-ranked greedy box matching, IoU 0.50:0.05:0.95, shared detector proposal floor 0.05, max 300 proposals/image; not the previous Ultralytics evaluator"
+      },
+      "verified_average_precision": {
+        "map50": 0.6430323529751051,
+        "map50_95": 0.25251833993579553,
+        "per_class": {
+          "0": {
+            "ap50": 0.6818568492993101,
+            "ap50_95": 0.25619971908207295
+          },
+          "1": {
+            "ap50": 0.6547972479512643,
+            "ap50_95": 0.28696170635097423
+          },
+          "2": {
+            "ap50": 0.5553608410855195,
+            "ap50_95": 0.1990847799910905
+          },
+          "3": {
+            "ap50": 0.567893182444343,
+            "ap50_95": 0.1833580705006309
+          },
+          "4": {
+            "ap50": 0.7552536440950885,
+            "ap50_95": 0.3369874237542091
+          }
+        },
+        "method": "101-point interpolated AP, confidence-ranked greedy box matching, IoU 0.50:0.05:0.95, shared detector proposal floor 0.05, max 300 proposals/image; not the previous Ultralytics evaluator"
+      }
+    }
+  },
+  "warmup": {
+    "failed_bias_start": 0.1,
+    "requested_lr": 0.00015,
+    "start_ratio": 666.6666666666667,
+    "fixed_bias_start": 0.00015,
+    "trainer_source_sha256": "a27cc841a387d893e48c8e43b66be34ee7341a980b728362a6e4406283430045",
+    "implementation_evidence": [
+      "self.args.warmup_bias_lr if x.get(\"param_group\") == \"bias\" else 0.0,",
+      "self.args.warmup_bias_lr = 0.0  # start bias warmup at zero"
+    ]
+  },
+  "limits": "Ranking/score changes and training-distribution differences are observed. Normalization ablations and matched warmup rerun test hypotheses; data resampling, short schedule, and frozen-verifier compatibility are not individually isolated. Confidence values are ranking scores, not calibrated probabilities."
+}

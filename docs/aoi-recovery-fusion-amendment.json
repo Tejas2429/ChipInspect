@@ -1,0 +1,8 @@
+{
+  "reason": "A refreshed verifier improves validation TP by only one at the full false-alarm budget. Before any final inference, test equal forest pooling and a fixed global detector/verifier score-weight grid .25/.5/.75 to improve constrained ranking. No fitting on validation labels beyond threshold/fusion selection; all final gates unchanged.",
+  "sources": {
+    "accepted": "fd457e523f10a08a9eb13122c57c18a1fd365a9eb43c6e26b7297614508fa749",
+    "refreshed": "242f1693203bede9bb14d120ceab9512e74f8624ae85d530b36cc4cf14f3d4fe"
+  },
+  "candidates": "Accepted/refreshed/pooled forests with detector_weight .25,.5,.75; original accepted .5 is control, refreshed .5 already in prior trials."
+}

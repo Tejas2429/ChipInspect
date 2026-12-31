@@ -1,0 +1,18 @@
+{
+  "model_version": "yolo-pcb-df7f61d4fbe3-p20382075",
+  "validation_examples": [
+    {
+      "id": "S_11085001.jpg",
+      "detections": 1
+    },
+    {
+      "id": "S_11833847.jpg",
+      "detections": 2
+    },
+    {
+      "id": "0370637.jpg",
+      "detections": 1
+    }
+  ],
+  "cached_and_served_math_match": true
+}

@@ -1,0 +1,11 @@
+{
+  "fresh_acceptance_passed": true,
+  "comparison_sha256": "955b713550f1ccd742c56443a06e7079764fb6b858a0e32f040acee98fb17caf",
+  "baseline_version": "yolo-pcb-df7f61d4fbe3-pd6c47c75",
+  "candidate_version": "yolo-pcb-df7f61d4fbe3-p2c418f45",
+  "installed_metadata_sha256": "fd457e523f10a08a9eb13122c57c18a1fd365a9eb43c6e26b7297614508fa749",
+  "service_restart_required": false,
+  "ready_after_restart": true,
+  "inspection_image_review_persisted": true,
+  "verified_live_version": "yolo-pcb-df7f61d4fbe3-p2c418f45"
+}

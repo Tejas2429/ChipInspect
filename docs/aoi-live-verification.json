@@ -1,0 +1,12 @@
+{
+  "ready": true,
+  "real_model_positive_uploads": 3,
+  "model_version": "yolo-pcb-df7f61d4fbe3-pd6c47c75",
+  "batch_exports_history_images_review_bad_upload_metrics": "passed",
+  "aoi_ui_inspect_history_system": "passed",
+  "inspection_ids": [
+    "073abbf0-7baf-46b6-9eb3-2872b18524eb",
+    "21861153-3847-4b91-8b02-a9164eaddc21",
+    "501fb487-5c1f-45a8-add1-9d724dc0b301"
+  ]
+}

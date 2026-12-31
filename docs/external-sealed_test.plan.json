@@ -1,0 +1,33 @@
+{
+  "split": "sealed_test",
+  "profiles": [
+    "raw",
+    "binary"
+  ],
+  "manifest_sha256": "628ed1a3277a6996f8e2169bd9443219a1a4c091bb2be041da6ba8b0eb5c3301",
+  "versions": {
+    "previous": "yolo-pcb-711a197fcee9-p4c5e40a3",
+    "improved": "yolo-pcb-711a197fcee9-p6dcd21d5"
+  },
+  "diagnostic_selection": {
+    "winner": "binary/improved",
+    "diagnostic_metrics": {
+      "tp": 32,
+      "fp": 75,
+      "fn": 213,
+      "precision": 0.29906542056074764,
+      "recall": 0.1306122448979592,
+      "f1": 0.18181818181818185,
+      "f2": 0.1471941122355106,
+      "images": 256,
+      "shared_positive_images": 144,
+      "verified_clean_images": 0,
+      "clean_false_alarm_rate": null,
+      "false_boxes_per_image": 0.29296875,
+      "shared_positive_unflagged_rate": 0.5416666666666666,
+      "unscored_model_class_predictions": 5
+    },
+    "deployment": "Diagnostic recall below 0.8: do not install experimental preprocessing; retain review-required input guard. Final test is reporting only."
+  },
+  "selection_rule": "Diagnostic-only: largest F2 among preprocessing variants; deploy only if precision and recall both exceed raw improved. No thresholds or weights changed."
+}

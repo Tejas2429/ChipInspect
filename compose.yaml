@@ -1,0 +1,60 @@
+name: chipinspect
+services:
+  api:
+    build: .
+    image: chipinspect:local
+    ports: ["127.0.0.1:8017:8017"]
+    volumes: ["./artifacts:/app/artifacts"]
+    restart: unless-stopped
+    networks: [inspection]
+  ui:
+    image: chipinspect:local
+    build: .
+    command: ["python", "-m", "streamlit", "run", "ui/dashboard.py", "--server.address", "0.0.0.0", "--server.port", "8517"]
+    environment:
+      CHIPINSPECT_API_URL: http://api:8017
+      CHIPINSPECT_PUBLIC_API_URL: http://127.0.0.1:8017
+    volumes:
+      - ./artifacts/demo:/app/artifacts/demo:ro
+    ports: ["127.0.0.1:8517:8517"]
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8517/_stcore/health')"]
+      interval: 20s
+      timeout: 5s
+      start_period: 30s
+    networks: [inspection]
+  prometheus:
+    image: prom/prometheus:v3.5.0
+    profiles: [monitoring]
+    command: ["--config.file=/etc/prometheus/prometheus.yml", "--storage.tsdb.retention.time=7d"]
+    volumes:
+      - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./monitoring/alerts.yml:/etc/prometheus/alerts.yml:ro
+      - prometheus-data:/prometheus
+    ports: ["127.0.0.1:9097:9090"]
+    depends_on: [api]
+    networks: [inspection]
+  grafana:
+    image: grafana/grafana:12.1.0
+    profiles: [monitoring]
+    environment:
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+      GF_AUTH_DISABLE_LOGIN_FORM: "false"
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_ANALYTICS_CHECK_FOR_UPDATES: "false"
+    volumes:
+      - grafana-data:/var/lib/grafana
+      - ./monitoring/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./monitoring/grafana/dashboards:/var/lib/grafana/dashboards:ro
+    ports: ["127.0.0.1:3007:3000"]
+    depends_on: [prometheus]
+    networks: [inspection]
+volumes:
+  prometheus-data:
+  grafana-data:
+networks:
+  inspection:

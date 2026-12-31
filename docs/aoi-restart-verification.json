@@ -1,0 +1,5 @@
+{
+  "ready_after_restart": true,
+  "record_image_review_persisted": true,
+  "model_version": "yolo-pcb-df7f61d4fbe3-pd6c47c75"
+}

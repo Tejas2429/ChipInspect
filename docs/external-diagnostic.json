@@ -1,0 +1,322 @@
+{
+  "split": "diagnostic",
+  "profiles": [
+    "raw",
+    "binary",
+    "binary640"
+  ],
+  "manifest_sha256": "628ed1a3277a6996f8e2169bd9443219a1a4c091bb2be041da6ba8b0eb5c3301",
+  "versions": {
+    "previous": "yolo-pcb-711a197fcee9-p4c5e40a3",
+    "improved": "yolo-pcb-711a197fcee9-p6dcd21d5"
+  },
+  "selection_rule": "Diagnostic-only: largest F2 among preprocessing variants; deploy only if precision and recall both exceed raw improved. No thresholds or weights changed.",
+  "results": {
+    "raw/previous": {
+      "metrics": {
+        "tp": 3,
+        "fp": 24,
+        "fn": 242,
+        "precision": 0.1111111111111111,
+        "recall": 0.012244897959183673,
+        "f1": 0.022058823529411766,
+        "f2": 0.014895729890764648,
+        "images": 256,
+        "shared_positive_images": 144,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.09375,
+        "shared_positive_unflagged_rate": 0.8888888888888888,
+        "unscored_model_class_predictions": 7
+      },
+      "average_precision": {
+        "map50": 0.012954120010609155,
+        "map50_95": 0.004385711786699442,
+        "per_class": {
+          "0": {
+            "ap50": 0.051379807817513425,
+            "ap50_95": 0.019935543119415443
+          },
+          "1": {
+            "ap50": 0.0004626630887387804,
+            "ap50_95": 0.00018506523549551216
+          },
+          "2": {
+            "ap50": 0.006525488882767164,
+            "ap50_95": 0.0007320429878271773
+          },
+          "3": {
+            "ap50": 0.0,
+            "ap50_95": 0.0
+          },
+          "4": {
+            "ap50": 0.006402640264026403,
+            "ap50_95": 0.0010759075907590759
+          }
+        },
+        "method": "101-point interpolated AP, confidence-ranked greedy box matching, IoU 0.50:0.05:0.95, shared detector proposal floor 0.05, max 300 proposals/image; not the previous Ultralytics evaluator"
+      },
+      "latency": {
+        "p50_ms": 48.47035000057076,
+        "p95_ms": 147.47177500066755,
+        "mean_ms": 74.21687226565155,
+        "samples": 256
+      }
+    },
+    "raw/improved": {
+      "metrics": {
+        "tp": 3,
+        "fp": 37,
+        "fn": 242,
+        "precision": 0.075,
+        "recall": 0.012244897959183673,
+        "f1": 0.021052631578947368,
+        "f2": 0.014705882352941176,
+        "images": 256,
+        "shared_positive_images": 144,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.14453125,
+        "shared_positive_unflagged_rate": 0.8541666666666666,
+        "unscored_model_class_predictions": 7
+      },
+      "average_precision": {
+        "map50": 0.013416845753465533,
+        "map50_95": 0.004486258889238363,
+        "per_class": {
+          "0": {
+            "ap50": 0.05313555035182048,
+            "ap50_95": 0.02033922263766906
+          },
+          "1": {
+            "ap50": 0.0005500550055005501,
+            "ap50_95": 0.00022002200220022004
+          },
+          "2": {
+            "ap50": 0.0068579357935793575,
+            "ap50_95": 0.0007704020402040203
+          },
+          "3": {
+            "ap50": 0.0,
+            "ap50_95": 0.0
+          },
+          "4": {
+            "ap50": 0.006540687616427284,
+            "ap50_95": 0.0011016477661185183
+          }
+        },
+        "method": "101-point interpolated AP, confidence-ranked greedy box matching, IoU 0.50:0.05:0.95, shared detector proposal floor 0.05, max 300 proposals/image; not the previous Ultralytics evaluator"
+      },
+      "latency": {
+        "p50_ms": 69.82185000015306,
+        "p95_ms": 83.03952499773004,
+        "mean_ms": 67.78950703122177,
+        "samples": 256
+      }
+    },
+    "binary/previous": {
+      "metrics": {
+        "tp": 30,
+        "fp": 150,
+        "fn": 215,
+        "precision": 0.16666666666666666,
+        "recall": 0.12244897959183673,
+        "f1": 0.1411764705882353,
+        "f2": 0.1293103448275862,
+        "images": 256,
+        "shared_positive_images": 144,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.5859375,
+        "shared_positive_unflagged_rate": 0.4791666666666667,
+        "unscored_model_class_predictions": 11
+      },
+      "average_precision": {
+        "map50": 0.10516439699363755,
+        "map50_95": 0.03200482132023258,
+        "per_class": {
+          "0": {
+            "ap50": 0.13563864005448165,
+            "ap50_95": 0.03617361307559327
+          },
+          "1": {
+            "ap50": 0.0,
+            "ap50_95": 0.0
+          },
+          "2": {
+            "ap50": 0.022365581741719993,
+            "ap50_95": 0.004777521238423158
+          },
+          "3": {
+            "ap50": 0.0566873514260349,
+            "ap50_95": 0.012242856058574614
+          },
+          "4": {
+            "ap50": 0.31113041174595124,
+            "ap50_95": 0.10683011622857186
+          }
+        },
+        "method": "101-point interpolated AP, confidence-ranked greedy box matching, IoU 0.50:0.05:0.95, shared detector proposal floor 0.05, max 300 proposals/image; not the previous Ultralytics evaluator"
+      },
+      "latency": {
+        "p50_ms": 48.849549999431474,
+        "p95_ms": 108.3387250037049,
+        "mean_ms": 78.66926015620379,
+        "samples": 256
+      }
+    },
+    "binary/improved": {
+      "metrics": {
+        "tp": 32,
+        "fp": 75,
+        "fn": 213,
+        "precision": 0.29906542056074764,
+        "recall": 0.1306122448979592,
+        "f1": 0.18181818181818185,
+        "f2": 0.1471941122355106,
+        "images": 256,
+        "shared_positive_images": 144,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.29296875,
+        "shared_positive_unflagged_rate": 0.5416666666666666,
+        "unscored_model_class_predictions": 5
+      },
+      "average_precision": {
+        "map50": 0.09727958362976755,
+        "map50_95": 0.02906293477971734,
+        "per_class": {
+          "0": {
+            "ap50": 0.1372437826285149,
+            "ap50_95": 0.03631729662206788
+          },
+          "1": {
+            "ap50": 0.0,
+            "ap50_95": 0.0
+          },
+          "2": {
+            "ap50": 0.05121519607688395,
+            "ap50_95": 0.009412881517808176
+          },
+          "3": {
+            "ap50": 0.06626282734148849,
+            "ap50_95": 0.013014375290782382
+          },
+          "4": {
+            "ap50": 0.23167611210195038,
+            "ap50_95": 0.08657012046792827
+          }
+        },
+        "method": "101-point interpolated AP, confidence-ranked greedy box matching, IoU 0.50:0.05:0.95, shared detector proposal floor 0.05, max 300 proposals/image; not the previous Ultralytics evaluator"
+      },
+      "latency": {
+        "p50_ms": 69.312550000177,
+        "p95_ms": 94.0029749963287,
+        "mean_ms": 72.00596484378252,
+        "samples": 256
+      }
+    },
+    "binary640/previous": {
+      "metrics": {
+        "tp": 29,
+        "fp": 120,
+        "fn": 216,
+        "precision": 0.19463087248322147,
+        "recall": 0.11836734693877551,
+        "f1": 0.14720812182741114,
+        "f2": 0.1284322409211692,
+        "images": 256,
+        "shared_positive_images": 144,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.46875,
+        "shared_positive_unflagged_rate": 0.5138888888888888,
+        "unscored_model_class_predictions": 7
+      },
+      "average_precision": {
+        "map50": 0.10130933333930352,
+        "map50_95": 0.028799167183163776,
+        "per_class": {
+          "0": {
+            "ap50": 0.09823475255724506,
+            "ap50_95": 0.026673025616031958
+          },
+          "1": {
+            "ap50": 0.0,
+            "ap50_95": 0.0
+          },
+          "2": {
+            "ap50": 0.03587927403816686,
+            "ap50_95": 0.004347549678666655
+          },
+          "3": {
+            "ap50": 0.04111605444135517,
+            "ap50_95": 0.010294819341810663
+          },
+          "4": {
+            "ap50": 0.33131658565975053,
+            "ap50_95": 0.1026804412793096
+          }
+        },
+        "method": "101-point interpolated AP, confidence-ranked greedy box matching, IoU 0.50:0.05:0.95, shared detector proposal floor 0.05, max 300 proposals/image; not the previous Ultralytics evaluator"
+      },
+      "latency": {
+        "p50_ms": 69.93629999851692,
+        "p95_ms": 167.97005000444187,
+        "mean_ms": 91.76127265649825,
+        "samples": 256
+      }
+    },
+    "binary640/improved": {
+      "metrics": {
+        "tp": 30,
+        "fp": 91,
+        "fn": 215,
+        "precision": 0.24793388429752067,
+        "recall": 0.12244897959183673,
+        "f1": 0.1639344262295082,
+        "f2": 0.1362397820163488,
+        "images": 256,
+        "shared_positive_images": 144,
+        "verified_clean_images": 0,
+        "clean_false_alarm_rate": null,
+        "false_boxes_per_image": 0.35546875,
+        "shared_positive_unflagged_rate": 0.5347222222222222,
+        "unscored_model_class_predictions": 6
+      },
+      "average_precision": {
+        "map50": 0.09225920189928397,
+        "map50_95": 0.02438408226112922,
+        "per_class": {
+          "0": {
+            "ap50": 0.09278705064187297,
+            "ap50_95": 0.024464806815828067
+          },
+          "1": {
+            "ap50": 0.0,
+            "ap50_95": 0.0
+          },
+          "2": {
+            "ap50": 0.06014691934956236,
+            "ap50_95": 0.007664432231315049
+          },
+          "3": {
+            "ap50": 0.06632031246105197,
+            "ap50_95": 0.016876145518007646
+          },
+          "4": {
+            "ap50": 0.24204172704393256,
+            "ap50_95": 0.07291502674049533
+          }
+        },
+        "method": "101-point interpolated AP, confidence-ranked greedy box matching, IoU 0.50:0.05:0.95, shared detector proposal floor 0.05, max 300 proposals/image; not the previous Ultralytics evaluator"
+      },
+      "latency": {
+        "p50_ms": 92.67425000143703,
+        "p95_ms": 177.21419999725185,
+        "mean_ms": 116.02695742175229,
+        "samples": 256
+      }
+    }
+  }
+}

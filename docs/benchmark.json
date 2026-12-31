@@ -1,0 +1,481 @@
+{
+  "split": "test",
+  "images": 500,
+  "normal_images_evaluated": 500,
+  "evaluation_status": "Previously inspected development benchmark; candidate selected using validation only. No independent generalization claim.",
+  "iou": 0.5,
+  "operating_metrics": {
+    "yolo_class_aware": {
+      "tp": 2053,
+      "fp": 175,
+      "fn": 1087,
+      "precision": 0.9214542190305206,
+      "recall": 0.6538216560509554,
+      "f1": 0.7649031296572281,
+      "f2": 0.6941439004598323,
+      "normal_images": 500,
+      "normal_false_reject_rate": 0.024,
+      "defective_image_escape_rate": 0.006
+    },
+    "reference_localization": {
+      "tp": 140,
+      "fp": 50989,
+      "fn": 3000,
+      "precision": 0.002738172074556514,
+      "recall": 0.044585987261146494,
+      "f1": 0.005159483314599495,
+      "f2": 0.010990908948170014
+    }
+  },
+  "per_class": {
+    "open": {
+      "tp": 372,
+      "fp": 10,
+      "fn": 287,
+      "precision": 0.9738219895287958,
+      "recall": 0.5644916540212443,
+      "f1": 0.7146974063400577,
+      "f2": 0.6163021868787276
+    },
+    "short": {
+      "tp": 163,
+      "fp": 33,
+      "fn": 315,
+      "precision": 0.8316326530612245,
+      "recall": 0.3410041841004184,
+      "f1": 0.48367952522255186,
+      "f2": 0.38662239089184053
+    },
+    "mousebite": {
+      "tp": 358,
+      "fp": 21,
+      "fn": 228,
+      "precision": 0.9445910290237467,
+      "recall": 0.6109215017064846,
+      "f1": 0.7419689119170984,
+      "f2": 0.657363202350349
+    },
+    "spur": {
+      "tp": 334,
+      "fp": 26,
+      "fn": 149,
+      "precision": 0.9277777777777778,
+      "recall": 0.6915113871635611,
+      "f1": 0.7924080664294186,
+      "f2": 0.7286212914485166
+    },
+    "spurious_copper": {
+      "tp": 436,
+      "fp": 18,
+      "fn": 28,
+      "precision": 0.960352422907489,
+      "recall": 0.9396551724137931,
+      "f1": 0.9498910675381265,
+      "f2": 0.9437229437229439
+    },
+    "pin_hole": {
+      "tp": 390,
+      "fp": 67,
+      "fn": 80,
+      "precision": 0.8533916849015317,
+      "recall": 0.8297872340425532,
+      "f1": 0.8414239482200647,
+      "f2": 0.8344030808729139
+    }
+  },
+  "reference_rejection_count": 18,
+  "reference_rejection_rate": 0.036,
+  "reference_rejections": [
+    {
+      "id": "90100027",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "90100028",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "90100035",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "90100036",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "90100044",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "90100051",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "90100059",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "90100060",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "90100067",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "90100075",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "12100160",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "12300115",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "12300116",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "12300133",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "12300135",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "12300222",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "12300223",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "12300224",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    }
+  ],
+  "timing": {
+    "yolo": {
+      "p50_ms": 99.14799999933166,
+      "p95_ms": 137.04446499996263,
+      "mean_ms": 100.59378200003266,
+      "samples": 1000
+    },
+    "reference": {
+      "p50_ms": 7.42770000215387,
+      "p95_ms": 10.283585000615856,
+      "mean_ms": 7.542167399958998,
+      "samples": 500
+    }
+  },
+  "timing_protocol": {
+    "common_proposal_floor": 0.05,
+    "warmup_per_model": 1,
+    "excludes": [
+      "decode",
+      "annotation",
+      "persistence",
+      "HTTP"
+    ]
+  },
+  "clean_reference_false_reject_proxy": {
+    "yolo": 0.024,
+    "reference": 0.0
+  },
+  "defective_image_escape_rate": {
+    "yolo": 0.006,
+    "reference": 0.0
+  },
+  "device": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "ram_rss_mb": 290.39453125,
+  "failed_examples": [
+    {
+      "id": "00041200",
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "flagged": true
+    },
+    {
+      "id": "00041206",
+      "tp": 3,
+      "fp": 1,
+      "fn": 2,
+      "flagged": true
+    },
+    {
+      "id": "00041207",
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "flagged": true
+    },
+    {
+      "id": "00041208",
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "flagged": true
+    },
+    {
+      "id": "00041209",
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "flagged": true
+    },
+    {
+      "id": "00041210",
+      "tp": 4,
+      "fp": 0,
+      "fn": 1,
+      "flagged": true
+    },
+    {
+      "id": "00041212",
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "flagged": true
+    },
+    {
+      "id": "00041213",
+      "tp": 4,
+      "fp": 0,
+      "fn": 1,
+      "flagged": true
+    },
+    {
+      "id": "00041214",
+      "tp": 4,
+      "fp": 0,
+      "fn": 1,
+      "flagged": true
+    },
+    {
+      "id": "00041215",
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "flagged": true
+    },
+    {
+      "id": "00041216",
+      "tp": 4,
+      "fp": 0,
+      "fn": 2,
+      "flagged": true
+    },
+    {
+      "id": "00041219",
+      "tp": 4,
+      "fp": 1,
+      "fn": 1,
+      "flagged": true
+    },
+    {
+      "id": "00041220",
+      "tp": 4,
+      "fp": 0,
+      "fn": 2,
+      "flagged": true
+    },
+    {
+      "id": "12000001",
+      "tp": 3,
+      "fp": 9,
+      "fn": 6,
+      "flagged": true
+    },
+    {
+      "id": "12000017",
+      "tp": 5,
+      "fp": 2,
+      "fn": 2,
+      "flagged": true
+    },
+    {
+      "id": "12000038",
+      "tp": 5,
+      "fp": 1,
+      "fn": 3,
+      "flagged": true
+    },
+    {
+      "id": "12000052",
+      "tp": 5,
+      "fp": 0,
+      "fn": 4,
+      "flagged": true
+    },
+    {
+      "id": "12000068",
+      "tp": 2,
+      "fp": 4,
+      "fn": 4,
+      "flagged": true
+    },
+    {
+      "id": "12000085",
+      "tp": 3,
+      "fp": 6,
+      "fn": 2,
+      "flagged": true
+    },
+    {
+      "id": "12000102",
+      "tp": 6,
+      "fp": 6,
+      "fn": 0,
+      "flagged": true
+    },
+    {
+      "id": "12000119",
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "flagged": true
+    },
+    {
+      "id": "12000136",
+      "tp": 2,
+      "fp": 0,
+      "fn": 4,
+      "flagged": true
+    },
+    {
+      "id": "12000155",
+      "tp": 5,
+      "fp": 0,
+      "fn": 2,
+      "flagged": true
+    },
+    {
+      "id": "12000171",
+      "tp": 5,
+      "fp": 4,
+      "fn": 1,
+      "flagged": true
+    },
+    {
+      "id": "12000187",
+      "tp": 4,
+      "fp": 6,
+      "fn": 2,
+      "flagged": true
+    },
+    {
+      "id": "12000204",
+      "tp": 4,
+      "fp": 8,
+      "fn": 3,
+      "flagged": true
+    },
+    {
+      "id": "12000593",
+      "tp": 2,
+      "fp": 8,
+      "fn": 3,
+      "flagged": true
+    },
+    {
+      "id": "12100000",
+      "tp": 4,
+      "fp": 1,
+      "fn": 3,
+      "flagged": true
+    },
+    {
+      "id": "12100001",
+      "tp": 4,
+      "fp": 0,
+      "fn": 3,
+      "flagged": true
+    },
+    {
+      "id": "12100002",
+      "tp": 5,
+      "fp": 0,
+      "fn": 3,
+      "flagged": true
+    }
+  ],
+  "model_metadata": {
+    "trained_for_pcb": true,
+    "classes": [
+      "open",
+      "short",
+      "mousebite",
+      "spur",
+      "spurious_copper",
+      "pin_hole"
+    ],
+    "sha256": "711a197fcee9d620364a256d51286caa74938738640e440b434a49cc35049c07",
+    "imgsz": 416,
+    "confidence_threshold": 0.7,
+    "class_thresholds": [
+      0.75,
+      0.8,
+      0.75,
+      0.7,
+      0.75,
+      0.8
+    ],
+    "selection": "Joint class-specific thresholds maximizing validation F2 under an image-level clean false-alarm constraint",
+    "normal_false_reject_target": 0.05,
+    "normal_false_reject_target_met": true,
+    "min_precision_target": 0.94,
+    "precision_target_met": true,
+    "validation_images": 496,
+    "operating_metrics": {
+      "tp": 1117,
+      "fp": 69,
+      "fn": 606,
+      "precision": 0.9418212478920742,
+      "recall": 0.6482878699941962,
+      "f1": 0.7679614987968374,
+      "f2": 0.6913840059420648,
+      "normal_images": 248,
+      "normal_false_reject_rate": 0.028225806451612902,
+      "defective_image_escape_rate": 0.0
+    },
+    "dataset_manifest_sha256": "988f38bbb85963a36544e9cd1631a182583e24f6c7d314adf123e048e390d1bd",
+    "source_cache": "artifacts\\experiments\\recall\\val416_verified.jsonl",
+    "verifier": {
+      "schema": "pcb-numpy-hog32-gray16-class-v1",
+      "sha256": "4d92d5d51778ec69b3d2474d71f899b0a65ad6dc81f08686137eb8bb033b1b65",
+      "paired_crops": 20600,
+      "hard_negatives": 526,
+      "positive_crops": 10300,
+      "training_samples": 21126,
+      "training_images": 752,
+      "dataset_manifest_sha256": "988f38bbb85963a36544e9cd1631a182583e24f6c7d314adf123e048e390d1bd",
+      "fit_split": "train",
+      "no_reference_at_inference": true,
+      "proposal_confidence": 0.05,
+      "score_rule": "sqrt(detector_confidence * verifier_probability); uncalibrated ranking score"
+    },
+    "validation_serving_precision_recheck": "Coordinates rounded to two decimals as in serving; thresholds unchanged"
+  },
+  "limitations": [
+    "Source folder is not guaranteed board identity. Official test shares source folders with trainval. Near-duplicate/crop leakage cannot be excluded. No real production clean-board set.",
+    "Clean templates are curated proxies, not a production clean-board set.",
+    "Reference baseline receives an aligned reference; YOLO receives one image.",
+    "Reference identical-image false-alarm proxy is trivial and should not imply real robustness.",
+    "Rejected reference comparisons count as unlocalized ground-truth boxes (false negatives), not excluded samples; rejection rate is separate from no-detection escape rate.",
+    "Inference timing excludes upload, image decode, annotation and storage.",
+    "Reference baseline results are retained from the prior unchanged-dataset run; they are not part of the new paired timing comparison.",
+    "Patch verifier is fitted on training crops and hard negatives only. Both deployed methods use a single image at inference."
+  ],
+  "standard_detection_metrics": {
+    "map50": 0.8297089738226662,
+    "map50_95": 0.5376821033167251
+  },
+  "ap_method": "101-point interpolated AP, confidence-ranked greedy box matching, IoU 0.50:0.05:0.95, shared detector proposal floor 0.05, max 300 proposals/image; not the previous Ultralytics evaluator",
+  "comparison_report": "docs\\recall-comparison.json"
+}

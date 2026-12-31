@@ -1,0 +1,575 @@
+{
+  "split": "test",
+  "images": 500,
+  "normal_images_evaluated": 500,
+  "evaluation_status": "Previously inspected benchmark: initial test false alarms informed adding normal training examples. Not a fresh external holdout.",
+  "iou": 0.5,
+  "operating_metrics": {
+    "yolo_class_aware": {
+      "tp": 1780,
+      "fp": 214,
+      "fn": 1360,
+      "precision": 0.892678034102307,
+      "recall": 0.5668789808917197,
+      "f1": 0.6934164394234515,
+      "f2": 0.6115157345059778
+    },
+    "yolo_localization": {
+      "tp": 1809,
+      "fp": 185,
+      "fn": 1331,
+      "precision": 0.9072216649949849,
+      "recall": 0.5761146496815287,
+      "f1": 0.7047136735488897,
+      "f2": 0.6214786313041089
+    },
+    "reference_localization": {
+      "tp": 140,
+      "fp": 50989,
+      "fn": 3000,
+      "precision": 0.002738172074556514,
+      "recall": 0.044585987261146494,
+      "f1": 0.005159483314599495,
+      "f2": 0.010990908948170014
+    }
+  },
+  "per_class": {
+    "open": {
+      "tp": 270,
+      "fp": 6,
+      "fn": 389,
+      "precision": 0.9782608695652174,
+      "recall": 0.40971168437025796,
+      "f1": 0.5775401069518717,
+      "f2": 0.4635989010989011
+    },
+    "short": {
+      "tp": 172,
+      "fp": 80,
+      "fn": 306,
+      "precision": 0.6825396825396826,
+      "recall": 0.3598326359832636,
+      "f1": 0.4712328767123288,
+      "f2": 0.39741219963031427
+    },
+    "mousebite": {
+      "tp": 283,
+      "fp": 9,
+      "fn": 303,
+      "precision": 0.9691780821917808,
+      "recall": 0.48293515358361777,
+      "f1": 0.6446469248291572,
+      "f2": 0.5367981790591805
+    },
+    "spur": {
+      "tp": 238,
+      "fp": 5,
+      "fn": 245,
+      "precision": 0.9794238683127572,
+      "recall": 0.4927536231884058,
+      "f1": 0.6556473829201102,
+      "f2": 0.5471264367816091
+    },
+    "spurious_copper": {
+      "tp": 432,
+      "fp": 21,
+      "fn": 32,
+      "precision": 0.9536423841059603,
+      "recall": 0.9310344827586207,
+      "f1": 0.9422028353326063,
+      "f2": 0.935469900389779
+    },
+    "pin_hole": {
+      "tp": 385,
+      "fp": 93,
+      "fn": 85,
+      "precision": 0.805439330543933,
+      "recall": 0.8191489361702128,
+      "f1": 0.8122362869198313,
+      "f2": 0.8163698049194231
+    }
+  },
+  "reference_rejection_count": 18,
+  "reference_rejection_rate": 0.036,
+  "reference_rejections": [
+    {
+      "id": "90100027",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "90100028",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "90100035",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "90100036",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "90100044",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "90100051",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "90100059",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "90100060",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "90100067",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "90100075",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "12100160",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "12300115",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "12300116",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "12300133",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "12300135",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "12300222",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "12300223",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    },
+    {
+      "id": "12300224",
+      "reason": "Too many differences: images may be misaligned or unsupported"
+    }
+  ],
+  "timing": {
+    "yolo": {
+      "p50_ms": 48.954699999740114,
+      "p95_ms": 59.927450000213796,
+      "mean_ms": 50.480603600015456,
+      "samples": 500
+    },
+    "reference": {
+      "p50_ms": 7.42770000215387,
+      "p95_ms": 10.283585000615856,
+      "mean_ms": 7.542167399958998,
+      "samples": 500
+    }
+  },
+  "timing_protocol": {
+    "batch_size": 1,
+    "yolo_warmup_images_excluded": 1,
+    "torch_threads": 4,
+    "excludes": [
+      "decode",
+      "annotation",
+      "storage",
+      "HTTP"
+    ]
+  },
+  "clean_reference_false_reject_proxy": {
+    "yolo": 0.11,
+    "reference": 0.0
+  },
+  "defective_image_escape_rate": {
+    "yolo": 0.018,
+    "reference": 0.0
+  },
+  "device": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "ram_rss_mb": 290.39453125,
+  "failed_examples": [
+    {
+      "id": "20085291",
+      "tp": 6,
+      "fp": 0,
+      "fn": 3,
+      "prediction_image": "artifacts\\failure-gallery\\test\\20085291-predictions.png",
+      "ground_truth_image": "artifacts\\failure-gallery\\test\\20085291-ground-truth.png"
+    },
+    {
+      "id": "20085292",
+      "tp": 4,
+      "fp": 0,
+      "fn": 3,
+      "prediction_image": "artifacts\\failure-gallery\\test\\20085292-predictions.png",
+      "ground_truth_image": "artifacts\\failure-gallery\\test\\20085292-ground-truth.png"
+    },
+    {
+      "id": "20085293",
+      "tp": 4,
+      "fp": 1,
+      "fn": 3,
+      "prediction_image": "artifacts\\failure-gallery\\test\\20085293-predictions.png",
+      "ground_truth_image": "artifacts\\failure-gallery\\test\\20085293-ground-truth.png"
+    },
+    {
+      "id": "20085294",
+      "tp": 5,
+      "fp": 1,
+      "fn": 4,
+      "prediction_image": "artifacts\\failure-gallery\\test\\20085294-predictions.png",
+      "ground_truth_image": "artifacts\\failure-gallery\\test\\20085294-ground-truth.png"
+    },
+    {
+      "id": "20085295",
+      "tp": 4,
+      "fp": 0,
+      "fn": 3,
+      "prediction_image": "artifacts\\failure-gallery\\test\\20085295-predictions.png",
+      "ground_truth_image": "artifacts\\failure-gallery\\test\\20085295-ground-truth.png"
+    },
+    {
+      "id": "20085296",
+      "tp": 6,
+      "fp": 0,
+      "fn": 3,
+      "prediction_image": "artifacts\\failure-gallery\\test\\20085296-predictions.png",
+      "ground_truth_image": "artifacts\\failure-gallery\\test\\20085296-ground-truth.png"
+    },
+    {
+      "id": "20085297",
+      "tp": 2,
+      "fp": 0,
+      "fn": 5
+    },
+    {
+      "id": "20085298",
+      "tp": 4,
+      "fp": 1,
+      "fn": 2
+    },
+    {
+      "id": "20085299",
+      "tp": 4,
+      "fp": 0,
+      "fn": 4
+    },
+    {
+      "id": "20085300",
+      "tp": 4,
+      "fp": 0,
+      "fn": 4
+    },
+    {
+      "id": "20085301",
+      "tp": 3,
+      "fp": 0,
+      "fn": 5
+    },
+    {
+      "id": "20085302",
+      "tp": 2,
+      "fp": 0,
+      "fn": 5
+    },
+    {
+      "id": "20085303",
+      "tp": 3,
+      "fp": 1,
+      "fn": 4
+    },
+    {
+      "id": "20085304",
+      "tp": 5,
+      "fp": 1,
+      "fn": 3
+    },
+    {
+      "id": "20085305",
+      "tp": 2,
+      "fp": 0,
+      "fn": 6
+    },
+    {
+      "id": "20085306",
+      "tp": 2,
+      "fp": 0,
+      "fn": 4
+    },
+    {
+      "id": "20085307",
+      "tp": 2,
+      "fp": 0,
+      "fn": 3
+    },
+    {
+      "id": "20085308",
+      "tp": 3,
+      "fp": 0,
+      "fn": 4
+    },
+    {
+      "id": "20085309",
+      "tp": 3,
+      "fp": 0,
+      "fn": 6
+    },
+    {
+      "id": "20085310",
+      "tp": 4,
+      "fp": 0,
+      "fn": 6
+    },
+    {
+      "id": "20085311",
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    {
+      "id": "20085313",
+      "tp": 4,
+      "fp": 0,
+      "fn": 2
+    },
+    {
+      "id": "20085314",
+      "tp": 3,
+      "fp": 0,
+      "fn": 4
+    },
+    {
+      "id": "20085315",
+      "tp": 4,
+      "fp": 0,
+      "fn": 3
+    },
+    {
+      "id": "20085316",
+      "tp": 3,
+      "fp": 1,
+      "fn": 2
+    },
+    {
+      "id": "20085317",
+      "tp": 7,
+      "fp": 0,
+      "fn": 2
+    },
+    {
+      "id": "20085318",
+      "tp": 5,
+      "fp": 0,
+      "fn": 2
+    },
+    {
+      "id": "20085319",
+      "tp": 3,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "id": "20085320",
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "id": "20085321",
+      "tp": 5,
+      "fp": 0,
+      "fn": 1
+    }
+  ],
+  "model_metadata": {
+    "trained_for_pcb": true,
+    "classes": [
+      "open",
+      "short",
+      "mousebite",
+      "spur",
+      "spurious_copper",
+      "pin_hole"
+    ],
+    "imgsz": 416,
+    "sha256": "711a197fcee9d620364a256d51286caa74938738640e440b434a49cc35049c07",
+    "confidence_threshold": 0.7,
+    "selection": "Maximum class-aware validation F2 subject to normal validation false-reject target, when normal examples exist",
+    "normal_validation_images": 248,
+    "normal_false_reject_target": 0.1,
+    "normal_false_reject_target_met": true,
+    "validation_images": 496,
+    "validation_sweep": {
+      "0.05": {
+        "tp": 1536,
+        "fp": 1424,
+        "fn": 187,
+        "precision": 0.518918918918919,
+        "recall": 0.8914683691236216,
+        "f1": 0.6559897501601537,
+        "f2": 0.779537149817296,
+        "normal_false_reject_rate": 0.6774193548387096
+      },
+      "0.1": {
+        "tp": 1507,
+        "fp": 986,
+        "fn": 216,
+        "precision": 0.6044925792218211,
+        "recall": 0.8746372605919908,
+        "f1": 0.7148956356736244,
+        "f2": 0.8028769312733085,
+        "normal_false_reject_rate": 0.5524193548387096
+      },
+      "0.15": {
+        "tp": 1484,
+        "fp": 759,
+        "fn": 239,
+        "precision": 0.661613909942042,
+        "recall": 0.861288450377249,
+        "f1": 0.7483610690872415,
+        "f2": 0.8122605363984674,
+        "normal_false_reject_rate": 0.4596774193548387
+      },
+      "0.2": {
+        "tp": 1460,
+        "fp": 621,
+        "fn": 263,
+        "precision": 0.7015857760691975,
+        "recall": 0.8473592571096924,
+        "f1": 0.7676130389064143,
+        "f2": 0.813551766410342,
+        "normal_false_reject_rate": 0.4112903225806452
+      },
+      "0.25": {
+        "tp": 1432,
+        "fp": 521,
+        "fn": 291,
+        "precision": 0.7332309267793139,
+        "recall": 0.8311085316308764,
+        "f1": 0.7791077257889011,
+        "f2": 0.8094968908988129,
+        "normal_false_reject_rate": 0.3467741935483871
+      },
+      "0.3": {
+        "tp": 1408,
+        "fp": 433,
+        "fn": 315,
+        "precision": 0.7648017381857686,
+        "recall": 0.8171793383633198,
+        "f1": 0.7901234567901235,
+        "f2": 0.8061376388411772,
+        "normal_false_reject_rate": 0.29838709677419356
+      },
+      "0.4": {
+        "tp": 1329,
+        "fp": 293,
+        "fn": 394,
+        "precision": 0.8193588162762022,
+        "recall": 0.771329077190946,
+        "f1": 0.7946188340807175,
+        "f2": 0.780479210711769,
+        "normal_false_reject_rate": 0.24193548387096775
+      },
+      "0.5": {
+        "tp": 1250,
+        "fp": 193,
+        "fn": 473,
+        "precision": 0.8662508662508662,
+        "recall": 0.7254788160185722,
+        "f1": 0.7896399241945673,
+        "f2": 0.7498500299940011,
+        "normal_false_reject_rate": 0.16532258064516128
+      },
+      "0.6": {
+        "tp": 1130,
+        "fp": 112,
+        "fn": 593,
+        "precision": 0.9098228663446055,
+        "recall": 0.6558328496807894,
+        "f1": 0.7622259696458684,
+        "f2": 0.6946151954757807,
+        "normal_false_reject_rate": 0.11693548387096774
+      },
+      "0.7": {
+        "tp": 955,
+        "fp": 63,
+        "fn": 768,
+        "precision": 0.9381139489194499,
+        "recall": 0.5542658154381892,
+        "f1": 0.6968259759211967,
+        "f2": 0.6036662452591657,
+        "normal_false_reject_rate": 0.07661290322580645
+      },
+      "0.8": {
+        "tp": 691,
+        "fp": 26,
+        "fn": 1032,
+        "precision": 0.9637377963737797,
+        "recall": 0.4010446894950667,
+        "f1": 0.5663934426229508,
+        "f2": 0.45406755158365086,
+        "normal_false_reject_rate": 0.03225806451612903
+      },
+      "0.9": {
+        "tp": 262,
+        "fp": 7,
+        "fn": 1461,
+        "precision": 0.9739776951672863,
+        "recall": 0.15206035983749275,
+        "f1": 0.26305220883534136,
+        "f2": 0.1829353442256668,
+        "normal_false_reject_rate": 0.008064516129032258
+      },
+      "0.95": {
+        "tp": 29,
+        "fp": 1,
+        "fn": 1694,
+        "precision": 0.9666666666666667,
+        "recall": 0.016831108531630876,
+        "f1": 0.03308613804905876,
+        "f2": 0.020947702976018487,
+        "normal_false_reject_rate": 0.004032258064516129
+      }
+    },
+    "source_checkpoint": "runs\\pcb_clean_negatives\\weights\\best.pt",
+    "limitations": "Research PCB scans only. Not a product acceptance certificate.",
+    "dataset_manifest_sha256": "988f38bbb85963a36544e9cd1631a182583e24f6c7d314adf123e048e390d1bd",
+    "runtime": {
+      "torch": "2.16.0+cpu",
+      "ultralytics": "8.4.266"
+    }
+  },
+  "limitations": [
+    "Source folder is not guaranteed board identity. Official test shares source folders with trainval. Near-duplicate/crop leakage cannot be excluded. No real production clean-board set.",
+    "Clean templates are curated proxies, not a production clean-board set.",
+    "Reference baseline receives an aligned reference; YOLO receives one image.",
+    "Reference identical-image false-alarm proxy is trivial and should not imply real robustness.",
+    "Rejected reference comparisons count as unlocalized ground-truth boxes (false negatives), not excluded samples; rejection rate is separate from no-detection escape rate.",
+    "Inference timing excludes upload, image decode, annotation and storage."
+  ],
+  "standard_detection_metrics": {
+    "map50": 0.8239901226489154,
+    "map50_95": 0.5338724674472093,
+    "per_class_map50_95": {
+      "open": 0.4866835141609996,
+      "short": 0.30538742666475427,
+      "mousebite": 0.5167141018760374,
+      "spur": 0.5097668650960194,
+      "spurious_copper": 0.767987974703639,
+      "pin_hole": 0.6166949221818065
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "baseline_metadata_sha256": "5f19ab6820b69f707cbab82a41f2512a0d0cfbd7b1b3152ccc345648f5bafa13",
+  "profiles": [
+    320,
+    416,
+    512
+  ],
+  "selection": "Validation only: deterministic beam search over five class thresholds at each inference size. Maximize TP subject to FP-box count, full-image FP-flag count and ROI proxy-flag count budgets. First try 80% of baseline FP boxes and 85% of baseline FP images, with zero ROI flags; if no recall gain use exact baseline FP/image budgets with zero ROI flags. Select highest validation TP, then fewer false boxes, fewer flagged images, then smaller input size. No weight training or final-test tuning.",
+  "fresh_acceptance": "Deploy only if paired fresh recall strictly improves and FP boxes, FP-flagged full images and ROI proxy flags each do not exceed frozen baseline. A failure is reported without tuning on test.",
+  "limits": "Same AOI collection; physical board identities unknown. No verified clean boards. ROI negatives are annotation-free proxies, not production clean-board FPR. Five supported classes only; manual review remains mandatory.",
+  "counts": {
+    "val": {
+      "full": 1024,
+      "roi_proxy": 412
+    },
+    "test": {
+      "full": 512,
+      "roi_proxy": 200
+    }
+  },
+  "manifest_sha256": "00636ce57afcd939cd899adf0e579b9abfaab9af03cbec9992e6ecf62ce24b21"
+}

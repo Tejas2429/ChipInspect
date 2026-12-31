@@ -1,0 +1,103 @@
+{
+  "selection_split": "val",
+  "test_used_for_selection": false,
+  "baseline_validation": {
+    "tp": 955,
+    "fp": 63,
+    "fn": 768,
+    "precision": 0.9381139489194499,
+    "recall": 0.5542658154381892,
+    "f1": 0.6968259759211967,
+    "f2": 0.6036662452591657,
+    "normal_false_reject_rate": 0.07661290322580645
+  },
+  "trials": [
+    {
+      "directory": "artifacts\\models\\pcb_class416",
+      "recall": 0.5316308763784098,
+      "precision": 0.885024154589372,
+      "normal_false_reject_rate": 0.04838709677419355,
+      "f2": 0.577772171060931
+    },
+    {
+      "directory": "artifacts\\models\\pcb_class416_budget7",
+      "recall": 0.612304120719675,
+      "precision": 0.8887952822240943,
+      "normal_false_reject_rate": 0.06854838709677419,
+      "f2": 0.6529273424928829
+    },
+    {
+      "directory": "artifacts\\models\\pcb_class640",
+      "recall": 0.4677887405687754,
+      "precision": 0.8166160081053698,
+      "normal_false_reject_rate": 0.04838709677419355,
+      "f2": 0.5114862292169058
+    },
+    {
+      "directory": "artifacts\\models\\pcb_class640_budget7",
+      "recall": 0.5774811375507836,
+      "precision": 0.898014440433213,
+      "normal_false_reject_rate": 0.06854838709677419,
+      "f2": 0.6218750000000001
+    },
+    {
+      "directory": "artifacts\\models\\pcb_verified416",
+      "recall": 0.7202553685432386,
+      "precision": 0.8535075653370013,
+      "normal_false_reject_rate": 0.04838709677419355,
+      "f2": 0.7434699257129164
+    },
+    {
+      "directory": "artifacts\\models\\pcb_verified416_precise",
+      "recall": 0.648868253047011,
+      "precision": 0.9418702611625948,
+      "normal_false_reject_rate": 0.028225806451612902,
+      "f2": 0.6919173164995668
+    },
+    {
+      "directory": "artifacts\\models\\pcb_verified640",
+      "recall": 0.7788740568775392,
+      "precision": 0.8055222088835534,
+      "normal_false_reject_rate": 0.04838709677419355,
+      "f2": 0.7840616966580978
+    },
+    {
+      "directory": "artifacts\\models\\pcb_verified640_precise",
+      "recall": 0.5153801508995938,
+      "precision": 0.9416755037115588,
+      "normal_false_reject_rate": 0.016129032258064516,
+      "f2": 0.5666879387364391
+    }
+  ],
+  "selected": {
+    "directory": "artifacts\\models\\pcb_verified416_precise",
+    "recall": 0.648868253047011,
+    "precision": 0.9418702611625948,
+    "normal_false_reject_rate": 0.028225806451612902,
+    "f2": 0.6919173164995668
+  },
+  "policy": "Improve validation recall and normal false alarms without reducing validation precision; maximize F2 among qualifying candidates",
+  "serving_precision_recheck": {
+    "tp": 1117,
+    "fp": 69,
+    "fn": 606,
+    "precision": 0.9418212478920742,
+    "recall": 0.6482878699941962,
+    "f1": 0.7679614987968374,
+    "f2": 0.6913840059420648,
+    "normal_images": 248,
+    "normal_false_reject_rate": 0.028225806451612902,
+    "defective_image_escape_rate": 0.0
+  },
+  "thresholds_changed_after_test": false,
+  "deployed": "C:\\Users\\tejas\\OneDrive\\Documents\\ChatGPT\\Chip-defect_detection\\artifacts\\models\\pcb",
+  "version": "yolo-pcb-711a197fcee9-p6dcd21d5",
+  "benchmark_acceptance": {
+    "recall_pp": 8.69426751592357,
+    "false_alarm_pp": -8.6,
+    "precision_pp": 2.8776184928213655,
+    "clean_false_alarms_removed": 44,
+    "clean_false_alarms_added": 1
+  },
+  "independent_holdout": false
+}

@@ -1,0 +1,17 @@
+groups:
+  - name: chipinspect
+    rules:
+      - alert: InspectionApiDown
+        expr: up{job="chipinspect"} == 0
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: Inspection API is unreachable
+      - alert: InspectionErrors
+        expr: sum(rate(chipinspect_http_requests_total{status=~"5.."}[5m])) > 0.1
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: Inspection API is returning server errors

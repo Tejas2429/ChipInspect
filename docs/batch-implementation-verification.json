@@ -1,0 +1,16 @@
+{
+  "windows_tests_passed": 74,
+  "linux_tests_passed": 66,
+  "linux_data_dependent_skips": 8,
+  "ruff": "passed",
+  "current_model_preserved": true,
+  "current_model_version": "yolo-pcb-df7f61d4fbe3-p2c418f45",
+  "fine_tuned_candidate_accepted": false,
+  "review_events_survive_restart": true,
+  "incomplete_automated_labels_excluded": true,
+  "canvas_real_browser_draw_move_remove": "passed",
+  "live_aoi": "batch-aoi-live.json",
+  "original_model_regression": "batch-original-model-smoke.json",
+  "normal_pcb_test_images": 100,
+  "author_normal_manifest_audit": "passed"
+}

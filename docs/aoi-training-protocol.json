@@ -1,0 +1,22 @@
+{
+  "source_manifest_sha256": "628ed1a3277a6996f8e2169bd9443219a1a4c091bb2be041da6ba8b0eb5c3301",
+  "classes": [
+    "open",
+    "short",
+    "mousebite",
+    "spur",
+    "spurious_copper",
+    "pin_hole"
+  ],
+  "supported_class_ids": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "verified_clean_full_images": 0,
+  "protocol": "Fine-tune DeepPCB YOLO11n on raw AOI RGB. Fixed eight epochs at 320, frozen first ten modules, CPU. Best epoch by validation only. Select shared scalar threshold on validation maximizing recall subject to precision>=0.75, false boxes/full-image<=0.10, and annotation-free ROI flag rate<=0.05; if infeasible minimize violation then maximize F2, disclose failure. Final test unopened for inference until candidate frozen. Compare installed DeepPCB model on identical raw inputs.",
+  "negative_scope": "96px annotation-free ROI proxies with 12px annotation exclusion margin. Derived using all nine source labels. Not verified clean boards; proxy flag rate is not production clean-board FPR. Unsupported full-image defects retain is_clean=false even if shared labels empty.",
+  "freshness": "Final groups exclude all 512 images/groups inspected in previous external test; adaptation, validation and final groups are disjoint. Source image deduplication was performed before these partitions. Physical board identity remains unknown."
+}

@@ -1,0 +1,12 @@
+{
+  "actual_browser_canvas_draw_move_remove": true,
+  "initial_boxes": 6,
+  "drawn_boxes": 7,
+  "after_removal": 6,
+  "saved_revision_event": 10,
+  "test_labels_excluded_from_curated_export": true,
+  "inspection_id": "135ec327-398b-43d3-a490-1a37cb33bf89",
+  "final_rerender_class_option_count": 10,
+  "duplicate_options_after_rerender": false,
+  "board_session_fields_visible": true
+}

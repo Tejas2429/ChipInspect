@@ -1,0 +1,14 @@
+{
+  "split": "diagnostic",
+  "profiles": [
+    "raw",
+    "binary",
+    "binary640"
+  ],
+  "manifest_sha256": "628ed1a3277a6996f8e2169bd9443219a1a4c091bb2be041da6ba8b0eb5c3301",
+  "versions": {
+    "previous": "yolo-pcb-711a197fcee9-p4c5e40a3",
+    "improved": "yolo-pcb-711a197fcee9-p6dcd21d5"
+  },
+  "selection_rule": "Diagnostic-only: largest F2 among preprocessing variants; deploy only if precision and recall both exceed raw improved. No thresholds or weights changed."
+}

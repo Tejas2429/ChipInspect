@@ -1,0 +1,681 @@
+{
+  "bn_changes": [
+    {
+      "tensor": "model.0.bn.running_mean",
+      "mean_absolute_change": 0.0
+    },
+    {
+      "tensor": "model.0.bn.running_var",
+      "mean_absolute_change": 0.0
+    },
+    {
+      "tensor": "model.1.bn.running_mean",
+      "mean_absolute_change": 0.0
+    },
+    {
+      "tensor": "model.1.bn.running_var",
+      "mean_absolute_change": 0.0
+    },
+    {
+      "tensor": "model.2.cv1.bn.running_mean",
+      "mean_absolute_change": 0.0
+    },
+    {
+      "tensor": "model.2.cv1.bn.running_var",
+      "mean_absolute_change": 0.0
+    },
+    {
+      "tensor": "model.2.cv2.bn.running_mean",
+      "mean_absolute_change": 0.0
+    },
+    {
+      "tensor": "model.2.cv2.bn.running_var",
+      "mean_absolute_change": 0.0
+    },
+    {
+      "tensor": "model.2.m.0.cv1.bn.running_mean",
+      "mean_absolute_change": 0.0
+    },
+    {
+      "tensor": "model.2.m.0.cv1.bn.running_var",
+      "mean_absolute_change": 0.0
+    },
+    {
+      "tensor": "model.2.m.0.cv2.bn.running_mean",
+      "mean_absolute_change": 0.0
+    },
+    {
+      "tensor": "model.2.m.0.cv2.bn.running_var",
+      "mean_absolute_change": 0.0
+    },
+    {
+      "tensor": "model.3.bn.running_mean",
+      "mean_absolute_change": 0.0
+    },
+    {
+      "tensor": "model.3.bn.running_var",
+      "mean_absolute_change": 0.0
+    },
+    {
+      "tensor": "model.4.cv1.bn.running_mean",
+      "mean_absolute_change": 0.0
+    },
+    {
+      "tensor": "model.4.cv1.bn.running_var",
+      "mean_absolute_change": 0.0
+    },
+    {
+      "tensor": "model.4.cv2.bn.running_mean",
+      "mean_absolute_change": 0.0
+    },
+    {
+      "tensor": "model.4.cv2.bn.running_var",
+      "mean_absolute_change": 0.0
+    },
+    {
+      "tensor": "model.4.m.0.cv1.bn.running_mean",
+      "mean_absolute_change": 0.0
+    },
+    {
+      "tensor": "model.4.m.0.cv1.bn.running_var",
+      "mean_absolute_change": 0.0
+    },
+    {
+      "tensor": "model.4.m.0.cv2.bn.running_mean",
+      "mean_absolute_change": 0.0
+    },
+    {
+      "tensor": "model.4.m.0.cv2.bn.running_var",
+      "mean_absolute_change": 0.0
+    },
+    {
+      "tensor": "model.5.bn.running_mean",
+      "mean_absolute_change": 0.04730510711669922
+    },
+    {
+      "tensor": "model.5.bn.running_var",
+      "mean_absolute_change": 0.018559694290161133
+    },
+    {
+      "tensor": "model.6.cv1.bn.running_mean",
+      "mean_absolute_change": 0.12601852416992188
+    },
+    {
+      "tensor": "model.6.cv1.bn.running_var",
+      "mean_absolute_change": 0.005729794502258301
+    },
+    {
+      "tensor": "model.6.cv2.bn.running_mean",
+      "mean_absolute_change": 0.09640971571207047
+    },
+    {
+      "tensor": "model.6.cv2.bn.running_var",
+      "mean_absolute_change": 0.010088205337524414
+    },
+    {
+      "tensor": "model.6.m.0.cv1.bn.running_mean",
+      "mean_absolute_change": 0.10072594881057739
+    },
+    {
+      "tensor": "model.6.m.0.cv1.bn.running_var",
+      "mean_absolute_change": 0.007166147232055664
+    },
+    {
+      "tensor": "model.6.m.0.cv2.bn.running_mean",
+      "mean_absolute_change": 0.05597889423370361
+    },
+    {
+      "tensor": "model.6.m.0.cv2.bn.running_var",
+      "mean_absolute_change": 0.0021376609802246094
+    },
+    {
+      "tensor": "model.6.m.0.cv3.bn.running_mean",
+      "mean_absolute_change": 0.12129122018814087
+    },
+    {
+      "tensor": "model.6.m.0.cv3.bn.running_var",
+      "mean_absolute_change": 0.01252889633178711
+    },
+    {
+      "tensor": "model.6.m.0.m.0.cv1.bn.running_mean",
+      "mean_absolute_change": 0.1789790689945221
+    },
+    {
+      "tensor": "model.6.m.0.m.0.cv1.bn.running_var",
+      "mean_absolute_change": 0.007901668548583984
+    },
+    {
+      "tensor": "model.6.m.0.m.0.cv2.bn.running_mean",
+      "mean_absolute_change": 0.07649321854114532
+    },
+    {
+      "tensor": "model.6.m.0.m.0.cv2.bn.running_var",
+      "mean_absolute_change": 0.006829738616943359
+    },
+    {
+      "tensor": "model.6.m.0.m.1.cv1.bn.running_mean",
+      "mean_absolute_change": 0.21429778635501862
+    },
+    {
+      "tensor": "model.6.m.0.m.1.cv1.bn.running_var",
+      "mean_absolute_change": 0.021523475646972656
+    },
+    {
+      "tensor": "model.6.m.0.m.1.cv2.bn.running_mean",
+      "mean_absolute_change": 0.05642888695001602
+    },
+    {
+      "tensor": "model.6.m.0.m.1.cv2.bn.running_var",
+      "mean_absolute_change": 0.0065419673919677734
+    },
+    {
+      "tensor": "model.7.bn.running_mean",
+      "mean_absolute_change": 0.16708049178123474
+    },
+    {
+      "tensor": "model.7.bn.running_var",
+      "mean_absolute_change": 0.018883168697357178
+    },
+    {
+      "tensor": "model.8.cv1.bn.running_mean",
+      "mean_absolute_change": 0.08628720045089722
+    },
+    {
+      "tensor": "model.8.cv1.bn.running_var",
+      "mean_absolute_change": 0.006838873028755188
+    },
+    {
+      "tensor": "model.8.cv2.bn.running_mean",
+      "mean_absolute_change": 0.06261573731899261
+    },
+    {
+      "tensor": "model.8.cv2.bn.running_var",
+      "mean_absolute_change": 0.011028289794921875
+    },
+    {
+      "tensor": "model.8.m.0.cv1.bn.running_mean",
+      "mean_absolute_change": 0.03479667007923126
+    },
+    {
+      "tensor": "model.8.m.0.cv1.bn.running_var",
+      "mean_absolute_change": 0.0032942891120910645
+    },
+    {
+      "tensor": "model.8.m.0.cv2.bn.running_mean",
+      "mean_absolute_change": 0.02643747441470623
+    },
+    {
+      "tensor": "model.8.m.0.cv2.bn.running_var",
+      "mean_absolute_change": 0.0013944506645202637
+    },
+    {
+      "tensor": "model.8.m.0.cv3.bn.running_mean",
+      "mean_absolute_change": 0.10974450409412384
+    },
+    {
+      "tensor": "model.8.m.0.cv3.bn.running_var",
+      "mean_absolute_change": 0.021718502044677734
+    },
+    {
+      "tensor": "model.8.m.0.m.0.cv1.bn.running_mean",
+      "mean_absolute_change": 0.12103068828582764
+    },
+    {
+      "tensor": "model.8.m.0.m.0.cv1.bn.running_var",
+      "mean_absolute_change": 0.0070046186447143555
+    },
+    {
+      "tensor": "model.8.m.0.m.0.cv2.bn.running_mean",
+      "mean_absolute_change": 0.07895032316446304
+    },
+    {
+      "tensor": "model.8.m.0.m.0.cv2.bn.running_var",
+      "mean_absolute_change": 0.014908075332641602
+    },
+    {
+      "tensor": "model.8.m.0.m.1.cv1.bn.running_mean",
+      "mean_absolute_change": 0.20758676528930664
+    },
+    {
+      "tensor": "model.8.m.0.m.1.cv1.bn.running_var",
+      "mean_absolute_change": 0.033419132232666016
+    },
+    {
+      "tensor": "model.8.m.0.m.1.cv2.bn.running_mean",
+      "mean_absolute_change": 0.10098125040531158
+    },
+    {
+      "tensor": "model.8.m.0.m.1.cv2.bn.running_var",
+      "mean_absolute_change": 0.021518707275390625
+    },
+    {
+      "tensor": "model.9.cv1.bn.running_mean",
+      "mean_absolute_change": 0.10321222245693207
+    },
+    {
+      "tensor": "model.9.cv1.bn.running_var",
+      "mean_absolute_change": 0.01649296283721924
+    },
+    {
+      "tensor": "model.9.cv2.bn.running_mean",
+      "mean_absolute_change": 0.3207642436027527
+    },
+    {
+      "tensor": "model.9.cv2.bn.running_var",
+      "mean_absolute_change": 0.026774287223815918
+    },
+    {
+      "tensor": "model.10.cv1.bn.running_mean",
+      "mean_absolute_change": 0.10376877337694168
+    },
+    {
+      "tensor": "model.10.cv1.bn.running_var",
+      "mean_absolute_change": 0.008334867656230927
+    },
+    {
+      "tensor": "model.10.cv2.bn.running_mean",
+      "mean_absolute_change": 0.0857536643743515
+    },
+    {
+      "tensor": "model.10.cv2.bn.running_var",
+      "mean_absolute_change": 0.06750822067260742
+    },
+    {
+      "tensor": "model.10.m.0.attn.qkv.bn.running_mean",
+      "mean_absolute_change": 0.08442863076925278
+    },
+    {
+      "tensor": "model.10.m.0.attn.qkv.bn.running_var",
+      "mean_absolute_change": 0.02486056089401245
+    },
+    {
+      "tensor": "model.10.m.0.attn.proj.bn.running_mean",
+      "mean_absolute_change": 0.12734931707382202
+    },
+    {
+      "tensor": "model.10.m.0.attn.proj.bn.running_var",
+      "mean_absolute_change": 0.014094829559326172
+    },
+    {
+      "tensor": "model.10.m.0.attn.pe.bn.running_mean",
+      "mean_absolute_change": 0.0551559254527092
+    },
+    {
+      "tensor": "model.10.m.0.attn.pe.bn.running_var",
+      "mean_absolute_change": 0.0022534746676683426
+    },
+    {
+      "tensor": "model.10.m.0.ffn.0.bn.running_mean",
+      "mean_absolute_change": 0.06626862287521362
+    },
+    {
+      "tensor": "model.10.m.0.ffn.0.bn.running_var",
+      "mean_absolute_change": 0.019001364707946777
+    },
+    {
+      "tensor": "model.10.m.0.ffn.1.bn.running_mean",
+      "mean_absolute_change": 0.02306586131453514
+    },
+    {
+      "tensor": "model.10.m.0.ffn.1.bn.running_var",
+      "mean_absolute_change": 0.0039307475090026855
+    },
+    {
+      "tensor": "model.13.cv1.bn.running_mean",
+      "mean_absolute_change": 0.09439291805028915
+    },
+    {
+      "tensor": "model.13.cv1.bn.running_var",
+      "mean_absolute_change": 0.014260709285736084
+    },
+    {
+      "tensor": "model.13.cv2.bn.running_mean",
+      "mean_absolute_change": 0.09779620170593262
+    },
+    {
+      "tensor": "model.13.cv2.bn.running_var",
+      "mean_absolute_change": 0.007640361785888672
+    },
+    {
+      "tensor": "model.13.m.0.cv1.bn.running_mean",
+      "mean_absolute_change": 0.13252928853034973
+    },
+    {
+      "tensor": "model.13.m.0.cv1.bn.running_var",
+      "mean_absolute_change": 0.010409832000732422
+    },
+    {
+      "tensor": "model.13.m.0.cv2.bn.running_mean",
+      "mean_absolute_change": 0.09686819463968277
+    },
+    {
+      "tensor": "model.13.m.0.cv2.bn.running_var",
+      "mean_absolute_change": 0.00659942626953125
+    },
+    {
+      "tensor": "model.16.cv1.bn.running_mean",
+      "mean_absolute_change": 0.03940632939338684
+    },
+    {
+      "tensor": "model.16.cv1.bn.running_var",
+      "mean_absolute_change": 0.002997487783432007
+    },
+    {
+      "tensor": "model.16.cv2.bn.running_mean",
+      "mean_absolute_change": 0.08778305351734161
+    },
+    {
+      "tensor": "model.16.cv2.bn.running_var",
+      "mean_absolute_change": 0.0019206404685974121
+    },
+    {
+      "tensor": "model.16.m.0.cv1.bn.running_mean",
+      "mean_absolute_change": 0.08713865280151367
+    },
+    {
+      "tensor": "model.16.m.0.cv1.bn.running_var",
+      "mean_absolute_change": 0.004014253616333008
+    },
+    {
+      "tensor": "model.16.m.0.cv2.bn.running_mean",
+      "mean_absolute_change": 0.0740283727645874
+    },
+    {
+      "tensor": "model.16.m.0.cv2.bn.running_var",
+      "mean_absolute_change": 0.004597187042236328
+    },
+    {
+      "tensor": "model.17.bn.running_mean",
+      "mean_absolute_change": 0.11110921204090118
+    },
+    {
+      "tensor": "model.17.bn.running_var",
+      "mean_absolute_change": 0.007786273956298828
+    },
+    {
+      "tensor": "model.19.cv1.bn.running_mean",
+      "mean_absolute_change": 0.047695375978946686
+    },
+    {
+      "tensor": "model.19.cv1.bn.running_var",
+      "mean_absolute_change": 0.0022139698266983032
+    },
+    {
+      "tensor": "model.19.cv2.bn.running_mean",
+      "mean_absolute_change": 0.08659784495830536
+    },
+    {
+      "tensor": "model.19.cv2.bn.running_var",
+      "mean_absolute_change": 0.006834506988525391
+    },
+    {
+      "tensor": "model.19.m.0.cv1.bn.running_mean",
+      "mean_absolute_change": 0.21383202075958252
+    },
+    {
+      "tensor": "model.19.m.0.cv1.bn.running_var",
+      "mean_absolute_change": 0.017342090606689453
+    },
+    {
+      "tensor": "model.19.m.0.cv2.bn.running_mean",
+      "mean_absolute_change": 0.10336940735578537
+    },
+    {
+      "tensor": "model.19.m.0.cv2.bn.running_var",
+      "mean_absolute_change": 0.017937898635864258
+    },
+    {
+      "tensor": "model.20.bn.running_mean",
+      "mean_absolute_change": 0.16899153590202332
+    },
+    {
+      "tensor": "model.20.bn.running_var",
+      "mean_absolute_change": 0.030702829360961914
+    },
+    {
+      "tensor": "model.22.cv1.bn.running_mean",
+      "mean_absolute_change": 0.050918690860271454
+    },
+    {
+      "tensor": "model.22.cv1.bn.running_var",
+      "mean_absolute_change": 0.006770424544811249
+    },
+    {
+      "tensor": "model.22.cv2.bn.running_mean",
+      "mean_absolute_change": 0.07848697900772095
+    },
+    {
+      "tensor": "model.22.cv2.bn.running_var",
+      "mean_absolute_change": 0.03591775894165039
+    },
+    {
+      "tensor": "model.22.m.0.cv1.bn.running_mean",
+      "mean_absolute_change": 0.07113783061504364
+    },
+    {
+      "tensor": "model.22.m.0.cv1.bn.running_var",
+      "mean_absolute_change": 0.011603474617004395
+    },
+    {
+      "tensor": "model.22.m.0.cv2.bn.running_mean",
+      "mean_absolute_change": 0.031225793063640594
+    },
+    {
+      "tensor": "model.22.m.0.cv2.bn.running_var",
+      "mean_absolute_change": 0.005150467157363892
+    },
+    {
+      "tensor": "model.22.m.0.cv3.bn.running_mean",
+      "mean_absolute_change": 0.08650799095630646
+    },
+    {
+      "tensor": "model.22.m.0.cv3.bn.running_var",
+      "mean_absolute_change": 0.0273972749710083
+    },
+    {
+      "tensor": "model.22.m.0.m.0.cv1.bn.running_mean",
+      "mean_absolute_change": 0.22926810383796692
+    },
+    {
+      "tensor": "model.22.m.0.m.0.cv1.bn.running_var",
+      "mean_absolute_change": 0.016947150230407715
+    },
+    {
+      "tensor": "model.22.m.0.m.0.cv2.bn.running_mean",
+      "mean_absolute_change": 0.07802703976631165
+    },
+    {
+      "tensor": "model.22.m.0.m.0.cv2.bn.running_var",
+      "mean_absolute_change": 0.03511834144592285
+    },
+    {
+      "tensor": "model.22.m.0.m.1.cv1.bn.running_mean",
+      "mean_absolute_change": 0.23002693057060242
+    },
+    {
+      "tensor": "model.22.m.0.m.1.cv1.bn.running_var",
+      "mean_absolute_change": 0.1051645278930664
+    },
+    {
+      "tensor": "model.22.m.0.m.1.cv2.bn.running_mean",
+      "mean_absolute_change": 0.06747652590274811
+    },
+    {
+      "tensor": "model.22.m.0.m.1.cv2.bn.running_var",
+      "mean_absolute_change": 0.03125119209289551
+    },
+    {
+      "tensor": "model.23.cv2.0.0.bn.running_mean",
+      "mean_absolute_change": 0.16738125681877136
+    },
+    {
+      "tensor": "model.23.cv2.0.0.bn.running_var",
+      "mean_absolute_change": 0.008906126022338867
+    },
+    {
+      "tensor": "model.23.cv2.0.1.bn.running_mean",
+      "mean_absolute_change": 0.08755141496658325
+    },
+    {
+      "tensor": "model.23.cv2.0.1.bn.running_var",
+      "mean_absolute_change": 0.02343130111694336
+    },
+    {
+      "tensor": "model.23.cv2.1.0.bn.running_mean",
+      "mean_absolute_change": 0.20579570531845093
+    },
+    {
+      "tensor": "model.23.cv2.1.0.bn.running_var",
+      "mean_absolute_change": 0.05809783935546875
+    },
+    {
+      "tensor": "model.23.cv2.1.1.bn.running_mean",
+      "mean_absolute_change": 0.1133124828338623
+    },
+    {
+      "tensor": "model.23.cv2.1.1.bn.running_var",
+      "mean_absolute_change": 0.0565338134765625
+    },
+    {
+      "tensor": "model.23.cv2.2.0.bn.running_mean",
+      "mean_absolute_change": 0.30443519353866577
+    },
+    {
+      "tensor": "model.23.cv2.2.0.bn.running_var",
+      "mean_absolute_change": 0.5082855224609375
+    },
+    {
+      "tensor": "model.23.cv2.2.1.bn.running_mean",
+      "mean_absolute_change": 0.0612323023378849
+    },
+    {
+      "tensor": "model.23.cv2.2.1.bn.running_var",
+      "mean_absolute_change": 0.1440753936767578
+    },
+    {
+      "tensor": "model.23.cv3.0.0.0.bn.running_mean",
+      "mean_absolute_change": 0.018045425415039062
+    },
+    {
+      "tensor": "model.23.cv3.0.0.0.bn.running_var",
+      "mean_absolute_change": 0.000423649325966835
+    },
+    {
+      "tensor": "model.23.cv3.0.0.1.bn.running_mean",
+      "mean_absolute_change": 0.06707143783569336
+    },
+    {
+      "tensor": "model.23.cv3.0.0.1.bn.running_var",
+      "mean_absolute_change": 0.0009555101278237998
+    },
+    {
+      "tensor": "model.23.cv3.0.1.0.bn.running_mean",
+      "mean_absolute_change": 0.028446579352021217
+    },
+    {
+      "tensor": "model.23.cv3.0.1.0.bn.running_var",
+      "mean_absolute_change": 0.0010422415798529983
+    },
+    {
+      "tensor": "model.23.cv3.0.1.1.bn.running_mean",
+      "mean_absolute_change": 0.075721874833107
+    },
+    {
+      "tensor": "model.23.cv3.0.1.1.bn.running_var",
+      "mean_absolute_change": 0.002728700637817383
+    },
+    {
+      "tensor": "model.23.cv3.1.0.0.bn.running_mean",
+      "mean_absolute_change": 0.019507821649312973
+    },
+    {
+      "tensor": "model.23.cv3.1.0.0.bn.running_var",
+      "mean_absolute_change": 0.0007381085306406021
+    },
+    {
+      "tensor": "model.23.cv3.1.0.1.bn.running_mean",
+      "mean_absolute_change": 0.09912514686584473
+    },
+    {
+      "tensor": "model.23.cv3.1.0.1.bn.running_var",
+      "mean_absolute_change": 0.0040378570556640625
+    },
+    {
+      "tensor": "model.23.cv3.1.1.0.bn.running_mean",
+      "mean_absolute_change": 0.025809329003095627
+    },
+    {
+      "tensor": "model.23.cv3.1.1.0.bn.running_var",
+      "mean_absolute_change": 0.001507131033577025
+    },
+    {
+      "tensor": "model.23.cv3.1.1.1.bn.running_mean",
+      "mean_absolute_change": 0.06683043390512466
+    },
+    {
+      "tensor": "model.23.cv3.1.1.1.bn.running_var",
+      "mean_absolute_change": 0.007448720745742321
+    },
+    {
+      "tensor": "model.23.cv3.2.0.0.bn.running_mean",
+      "mean_absolute_change": 0.01957000233232975
+    },
+    {
+      "tensor": "model.23.cv3.2.0.0.bn.running_var",
+      "mean_absolute_change": 0.0014386603143066168
+    },
+    {
+      "tensor": "model.23.cv3.2.0.1.bn.running_mean",
+      "mean_absolute_change": 0.07987234741449356
+    },
+    {
+      "tensor": "model.23.cv3.2.0.1.bn.running_var",
+      "mean_absolute_change": 0.05018959194421768
+    },
+    {
+      "tensor": "model.23.cv3.2.1.0.bn.running_mean",
+      "mean_absolute_change": 0.038004640489816666
+    },
+    {
+      "tensor": "model.23.cv3.2.1.0.bn.running_var",
+      "mean_absolute_change": 0.003675623331218958
+    },
+    {
+      "tensor": "model.23.cv3.2.1.1.bn.running_mean",
+      "mean_absolute_change": 0.10691113770008087
+    },
+    {
+      "tensor": "model.23.cv3.2.1.1.bn.running_var",
+      "mean_absolute_change": 0.02924342080950737
+    }
+  ],
+  "training_distributions": {
+    "original": {
+      "images": 5120,
+      "full": 4096,
+      "roi": 1024,
+      "boxes_by_class": {
+        "3": 1881,
+        "4": 643,
+        "2": 999,
+        "0": 700,
+        "1": 378
+      },
+      "mean_box_area": 451.01536503159485
+    },
+    "fine_tune": {
+      "images": 2560,
+      "full": 2048,
+      "roi": 512,
+      "boxes_by_class": {
+        "2": 824,
+        "0": 498,
+        "1": 427,
+        "3": 1766,
+        "4": 448
+      },
+      "mean_box_area": 355.1754586535846
+    }
+  },
+  "note": "Associations are not causal attribution. Buffer-only validation ablations measure whether changed normalization explains the regression."
+}

@@ -1,0 +1,43 @@
+{
+  "dataset": "DsPCBSD+",
+  "doi": "10.6084/m9.figshare.24970329.v1",
+  "archive_sha256": "b256846a1f2cf17e6e88be49c551ebf2c7551601e08691f50c70dc367a218817",
+  "shared_class_map": {
+    "SH": 1,
+    "SP": 3,
+    "SC": 4,
+    "OP": 0,
+    "MB": 2
+  },
+  "prior_exact_overlap": [],
+  "prior_near_overlap_candidates_excluded": [],
+  "external_near_duplicate_edges": 427,
+  "conflicting_duplicate_groups_excluded": 0,
+  "groups": 10043,
+  "source_images": 10259,
+  "partition_counts": {
+    "adaptation": 6173,
+    "diagnostic": 2014,
+    "sealed_test": 2072
+  },
+  "verified_clean_images": 0,
+  "selected_class_counts": {
+    "diagnostic": {
+      "3": 67,
+      "2": 73,
+      "4": 37,
+      "1": 22,
+      "0": 46
+    },
+    "sealed_test": {
+      "4": 93,
+      "0": 94,
+      "3": 166,
+      "2": 116,
+      "1": 52
+    }
+  },
+  "protocol": "Compare frozen previous/improved pipelines on diagnostic only; choose any fixes there. Sealed test is not used for fitting, calibration or choosing fixes. No clean images may be inferred from unsupported labels.",
+  "limitations": "Separate collection and no detected overlap with prior images; complete physical-board/acquisition independence cannot be proven from provided metadata. Perceptual grouping is conservative, not board identity.",
+  "manifest_sha256": "628ed1a3277a6996f8e2169bd9443219a1a4c091bb2be041da6ba8b0eb5c3301"
+}
