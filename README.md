@@ -1,5 +1,9 @@
 # ChipInspect
 
+## Full-replay training and checkpoint gates
+
+The new workflow audits image/label integrity and split leakage, retains all original training examples, saves every epoch, and selects by recall within strict false-alarm limits. **105 Windows tests and 93 Linux tests passed** (12 Linux tests skipped missing local data/models). Four epochs and eight validation profiles were evaluated; none met the full gate, so the accepted model remains installed and the 440-image final cohort stays unevaluated. [Workflow and commands](docs/FULL_REPLAY_GUIDE.md) · [Measured results](docs/FULL_REPLAY_RESULTS.md).
+
 ## Fine-tune regression investigation
 
 The AdamW bias-warmup bug is fixed and **82 tests pass**. Two new fresh-data recovery rounds failed the complete recall/false-alarm gate: the first gained recall but increased false boxes; the conservative second matched the current model. The accepted AOI model remains installed. [Diagnosis, both comparisons and limitations](docs/AOI_REGRESSION_RECOVERY.md).

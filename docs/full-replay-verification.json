@@ -1,0 +1,14 @@
+{
+  "windows_tests": "105 passed in 46.53s",
+  "linux_tests": "93 passed, 12 skipped in 62.65s (0:01:02)",
+  "ruff": "passed",
+  "manifest_sha256": "7a6819e132d3185bc4c2e9785e4398ff4c6fb27acdabfc35124c4d14c8268219",
+  "selection_sha256": "f04a4e033d4d99c10bccbb71cdb167951fe2933fb644e53492d14b1b4028bb14",
+  "qualified_checkpoint": null,
+  "final_evaluation_performed": false,
+  "fresh_accepted": null,
+  "installed": false,
+  "canonical_metadata_sha256": "fd457e523f10a08a9eb13122c57c18a1fd365a9eb43c6e26b7297614508fa749",
+  "baseline_metadata_sha256": "fd457e523f10a08a9eb13122c57c18a1fd365a9eb43c6e26b7297614508fa749",
+  "final_scope": "same source collection; target-camera normal-board FPR unavailable"
+}

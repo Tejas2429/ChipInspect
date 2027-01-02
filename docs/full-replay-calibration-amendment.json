@@ -1,0 +1,7 @@
+{
+  "reason": "A coarse confidence grid can discard true detections at zero-FP operating points even when a feasible finer threshold exists. Before final selection or any final inference, refine threshold resolution for every saved epoch/profile uniformly. No model, training data, false-alarm budget or final cohort changes.",
+  "threshold_grid": "0.05 through 0.995 in steps of 0.005, plus 1.0",
+  "original_protocol_sha256": "624ac2d284cbf2199f4505d3889f65d748f3a0cd50a76beb2a14cef3b04988a3",
+  "selection": "Same fixed eight epoch/profile candidates, >=20% validation false-box/image margin, and unchanged zero-extra-clean/ROI flags. Final remains sealed without a qualifying candidate.",
+  "regression_test": "Two TP at .511 and one FP at .506: coarse .025 grid finds zero TP at zero FP; .510 threshold recovers both TP at zero FP."
+}

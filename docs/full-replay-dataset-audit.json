@@ -1,0 +1,33 @@
+{
+  "splits": {
+    "train": {
+      "images": 6144,
+      "boxes": 5698,
+      "verified_clean": 0,
+      "roi_proxies": 1024
+    },
+    "val": {
+      "images": 1436,
+      "boxes": 1114,
+      "verified_clean": 0,
+      "roi_proxies": 412
+    },
+    "test": {
+      "images": 642,
+      "boxes": 536,
+      "verified_clean": 0,
+      "roi_proxies": 202
+    }
+  },
+  "file_integrity_checked": true,
+  "group_disjoint": true,
+  "physical_board_identity_complete": false,
+  "capture_session_identity_complete": false,
+  "missing_identity_records": {
+    "board_id": 8222,
+    "capture_session": 8222
+  },
+  "independence_limit": "Near-duplicate groups and hashes are checked; physical board/session independence is unknown where IDs are missing.",
+  "materialized_labels_checked": 6812,
+  "manifest_sha256": "7a6819e132d3185bc4c2e9785e4398ff4c6fb27acdabfc35124c4d14c8268219"
+}

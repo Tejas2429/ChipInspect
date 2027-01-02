@@ -30,6 +30,9 @@ def main():
     parser.add_argument("--warmup-epochs", type=float, default=3.0)
     parser.add_argument("--warmup-bias-lr", type=float, help="Defaults to min(0.1, lr0) for AdamW")
     parser.add_argument("--resume", type=Path)
+    parser.add_argument(
+        "--save-period", type=int, default=-1, help="Save epoch checkpoints for constrained selection"
+    )
     args = parser.parse_args()
     warmup_bias_lr = bias_warmup_rate(args.optimizer, args.lr0, args.warmup_bias_lr)
     import torch
@@ -70,6 +73,7 @@ def main():
         hsv_s=0.0,
         hsv_v=0.1,
         resume=bool(args.resume),
+        save_period=args.save_period,
     )
     best = Path(model.trainer.best)
     print(

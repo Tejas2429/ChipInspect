@@ -22,7 +22,14 @@ def measured(rows, thresholds):
     }
 
 
-def search(rows, reference, *, buffered=True, width=12, factor=None, clean_rows=(), clean_budget=0):
+def search(
+    rows, reference, *, buffered=True, width=12, factor=None, clean_rows=(), clean_budget=0, grid=None
+):
+    grid = GRID if grid is None else sorted(set(grid))
+    if not grid or any(
+        not isinstance(t, (float, int)) or not math.isfinite(t) or not 0 < t <= 1 for t in grid
+    ):
+        raise ValueError("Threshold grid must contain finite values in (0, 1]")
     box_budget = math.floor(reference["fp"] * (factor if factor is not None else 0.8 if buffered else 1))
     image_budget = math.floor(
         reference["fp_flagged_full_images"] * (factor if factor is not None else 0.85 if buffered else 1)
@@ -31,7 +38,7 @@ def search(rows, reference, *, buffered=True, width=12, factor=None, clean_rows=
     states = [(0, 0, 0, 0, [], 0)]
     for label in range(5):
         curves = []
-        for threshold in GRID:
+        for threshold in grid:
             tp, fp, image_bits, proxy_bits = 0, 0, 0, 0
             for index, row in enumerate(rows):
                 pred = [
