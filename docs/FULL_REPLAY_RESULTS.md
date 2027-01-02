@@ -1,5 +1,7 @@
 # Full-replay implementation and results
 
+> Historical snapshot: the reserved cohort was later evaluated once in the [localization-aware repair](REPLAY_REPAIR_RESULTS.md). It is no longer an untouched test set.
+
 No checkpoint passed the strict validation gate. Final data were not evaluated; the accepted model remains installed.
 
 ## Implemented

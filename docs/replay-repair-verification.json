@@ -1,0 +1,19 @@
+{
+  "windows_tests": 111,
+  "linux_tests_passed": 99,
+  "linux_tests_skipped_missing_local_data": 12,
+  "ruff": "passed",
+  "docker_build": "passed",
+  "staged_v2_linux_parity_validation_examples": 3,
+  "current_model_live_report_sha256": "4b0623b86a2da8f67bf33511538d1dd65ba2c8a4c453750487f5799f96645c75",
+  "selection_sha256": "a3dbece61fa78ace95bb07ba116ac1de33ec0ab3d99a110c52400dc0d2b6b20d",
+  "comparison_sha256": "e827088c5c2967808be3d0cd2e79ffea140639d665135463f7372a0556f68942",
+  "validation_qualified": true,
+  "final_accepted": false,
+  "production_model_changed": false,
+  "canonical_metadata_sha256": "fd457e523f10a08a9eb13122c57c18a1fd365a9eb43c6e26b7297614508fa749",
+  "baseline_metadata_sha256": "fd457e523f10a08a9eb13122c57c18a1fd365a9eb43c6e26b7297614508fa749",
+  "canonical_weights_sha256": "df7f61d4fbe3b21ade2d8bf4161935ccb1295edc1238a613ca2ee3460d4253aa",
+  "baseline_weights_sha256": "df7f61d4fbe3b21ade2d8bf4161935ccb1295edc1238a613ca2ee3460d4253aa",
+  "reserved_cohort_status": "consumed once; diagnostic-only future reuse"
+}

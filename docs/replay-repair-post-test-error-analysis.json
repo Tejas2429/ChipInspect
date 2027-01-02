@@ -1,0 +1,15 @@
+{
+  "scope": "Diagnostic only, after the frozen final test. No model/threshold changes or second candidate evaluation permitted on these images.",
+  "false_box_types": {
+    "current": {
+      "localization_near_miss": 14,
+      "background_or_unsupported": 8,
+      "wrong_class": 3
+    },
+    "recovered": {
+      "localization_near_miss": 12,
+      "background_or_unsupported": 12,
+      "wrong_class": 4
+    }
+  }
+}

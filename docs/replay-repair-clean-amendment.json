@@ -1,0 +1,11 @@
+{
+  "protocol_sha256": "5b55dac738183440769bf51ca7742ba73216ead3b7aa5e2b6f3a5afb0d87e080",
+  "policy": "Reclassify previously evaluated normal images as development only, explicitly retiring their former test status. Never use the reserved new normals. Keep original 100 PCB1/2 normals at zero flags; bound both flag images and false boxes across all 400 known normals at accepted baseline counts. No fitting on normal development images.",
+  "images": 400,
+  "source_cache_sha256": {
+    "artifacts/next_batch/baseline-clean-val.json": "a5b9799b46986758a787c2048765926504cc60848046ebabc178bbb862afa044",
+    "artifacts/next_batch/fresh-clean-current.json": "5298978b7eec76ed7802ee672c01a3c8f7e5299834869a5b7f274b9dba31361c",
+    "artifacts/aoi_recovery/fresh-clean-current.json": "e9b3a2e73ed871469e680d04b8f5c45cadf0fd7f907e9445bb89994abed1f5f3",
+    "artifacts/aoi_conservative/fresh-clean-current.json": "50da1450d2b6394342b0f5f4ef9b50da6857eccec997b02223956407ebbcdf86"
+  }
+}

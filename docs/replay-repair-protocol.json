@@ -1,0 +1,15 @@
+{
+  "manifest_sha256": "7a6819e132d3185bc4c2e9785e4398ff4c6fb27acdabfc35124c4d14c8268219",
+  "baseline_metadata_sha256": "fd457e523f10a08a9eb13122c57c18a1fd365a9eb43c6e26b7297614508fa749",
+  "source_checkpoint_sha256": "54ff3eba716a83091cc61dde292db56a127011ba6510b4ad652c1312a708613c",
+  "source_epoch": 4,
+  "diagnosis": "Original gate required 20% fewer FP boxes/images, stricter than no increase. At equal validation budgets epoch4 + frozen verifier achieves 413 TP/43 FP versus accepted 409 TP/46 FP. 19/43 epoch4 false boxes are localization near misses, while the old verifier excluded IoU .25-.5 negatives.",
+  "training": "On full-replay TRAIN only, mine epoch4 proposals. Positives: GT and small jitters with class-aware IoU>=.5, plus correctly located proposals. Negatives: proposals with IoU<.5 including near misses, up to 12 per image prioritized by near overlap/confidence; up to two shifted GT near misses; five center negatives per ROI. Fit fixed 160-tree ExtraTrees v1-context control and v2-context+core features, same hyperparameters and seed. No validation/final fitting.",
+  "profiles": "Frozen original verifier, refreshed quality-v1, quality-v2; detector score weights .25/.5/.75 for each. Same fixed final-epoch YOLO checkpoint. Grid .005. Prefer 20%, then 10% validation FP-box/image margin; if neither yields TP gain, use exact no-increase budget. ALL require greater TP and no extra ROI/clean flags or clean boxes.",
+  "final": "Freeze one winner and compare once on the existing 440-image reserved AOI cohort, 202 ROI proxies and existing 100 unseen VisA normals. Require greater TP with no increase in FP boxes, FP-affected images, ROI flags, or normal-image flags/boxes. Never tune on final. Keep current model if final fails.",
+  "feature_schemas": [
+    "pcb-numpy-hog32-gray16-class-v1",
+    "pcb-numpy-context-core-quality-v2"
+  ],
+  "sample_limit": "No paid resources, local CPU. All prior failed experiments remain recorded."
+}

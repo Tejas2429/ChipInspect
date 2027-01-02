@@ -1,0 +1,12 @@
+{
+  "current": {
+    "background_or_unsupported": 22,
+    "localization_near_miss": 16,
+    "wrong_class": 8
+  },
+  "epoch4": {
+    "background_or_unsupported": 19,
+    "wrong_class": 5,
+    "localization_near_miss": 19
+  }
+}

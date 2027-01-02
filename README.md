@@ -1,8 +1,12 @@
 # ChipInspect
 
+## Latest localization-aware repair
+
+The earlier 20% false-alarm reduction gate was stricter than the no-increase goal. A localization-aware verifier qualified on validation and was tested once on the reserved **440 images**: recall **37.87% → 42.16%**, false boxes **25 → 28**. The candidate was rejected; the accepted model remains installed. **111 Windows tests passed; Linux passed 99 with 12 local-data skips.** [Diagnosis, changes and complete comparison](docs/REPLAY_REPAIR_RESULTS.md).
+
 ## Full-replay training and checkpoint gates
 
-The new workflow audits image/label integrity and split leakage, retains all original training examples, saves every epoch, and selects by recall within strict false-alarm limits. **105 Windows tests and 93 Linux tests passed** (12 Linux tests skipped missing local data/models). Four epochs and eight validation profiles were evaluated; none met the full gate, so the accepted model remains installed and the 440-image final cohort stays unevaluated. [Workflow and commands](docs/FULL_REPLAY_GUIDE.md) · [Measured results](docs/FULL_REPLAY_RESULTS.md).
+The new workflow audits image/label integrity and split leakage, retains all original training examples, saves every epoch, and selects by recall within strict false-alarm limits. **105 Windows tests and 93 Linux tests passed** (12 Linux tests skipped missing local data/models). Four epochs and eight validation profiles were evaluated; none met the full gate, so the accepted model remained installed. The reserved cohort was subsequently evaluated in the localization-aware repair above. [Workflow and commands](docs/FULL_REPLAY_GUIDE.md) Â· [Measured results](docs/FULL_REPLAY_RESULTS.md).
 
 ## Fine-tune regression investigation
 

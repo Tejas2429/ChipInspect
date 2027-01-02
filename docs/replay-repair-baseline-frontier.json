@@ -1,0 +1,47 @@
+[
+  {
+    "candidate_id": "accepted_weights_recalibrated",
+    "factor": 0.8,
+    "tp": 387,
+    "fp": 34,
+    "fp_images": 32,
+    "thresholds": [
+      0.565,
+      0.78,
+      0.545,
+      0.55,
+      0.63,
+      1.0
+    ]
+  },
+  {
+    "candidate_id": "accepted_weights_recalibrated",
+    "factor": 0.9,
+    "tp": 405,
+    "fp": 39,
+    "fp_images": 36,
+    "thresholds": [
+      0.565,
+      0.715,
+      0.545,
+      0.55,
+      0.63,
+      1.0
+    ]
+  },
+  {
+    "candidate_id": "accepted_weights_recalibrated",
+    "factor": 1.0,
+    "tp": 420,
+    "fp": 44,
+    "fp_images": 40,
+    "thresholds": [
+      0.565,
+      0.715,
+      0.545,
+      0.55,
+      0.575,
+      1.0
+    ]
+  }
+]

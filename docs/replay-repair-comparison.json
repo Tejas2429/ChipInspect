@@ -1,0 +1,75 @@
+{
+  "current": {
+    "metrics": {
+      "tp": 203,
+      "fp": 25,
+      "fn": 333,
+      "precision": 0.8903508771929824,
+      "recall": 0.3787313432835821,
+      "f1": 0.5314136125654451,
+      "f2": 0.42790893760539633,
+      "images": 440,
+      "shared_positive_images": 266,
+      "verified_clean_images": 0,
+      "clean_false_alarm_rate": null,
+      "false_boxes_per_image": 0.056818181818181816,
+      "shared_positive_unflagged_rate": 0.40601503759398494,
+      "unscored_model_class_predictions": 0,
+      "fp_flagged_full_images": 19,
+      "roi_proxy_images": 202,
+      "roi_proxy_flags": 0,
+      "roi_proxy_flag_rate": 0.0
+    },
+    "clean": {
+      "images": 100,
+      "flagged_images": 0,
+      "false_boxes": 0,
+      "false_alarm_rate": 0.0,
+      "wilson_95_interval": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+    },
+    "model_version": "yolo-pcb-df7f61d4fbe3-p2c418f45",
+    "metadata_sha256": "fd457e523f10a08a9eb13122c57c18a1fd365a9eb43c6e26b7297614508fa749"
+  },
+  "recovered": {
+    "metrics": {
+      "tp": 226,
+      "fp": 28,
+      "fn": 310,
+      "precision": 0.889763779527559,
+      "recall": 0.4216417910447761,
+      "f1": 0.5721518987341772,
+      "f2": 0.4712260216847373,
+      "images": 440,
+      "shared_positive_images": 266,
+      "verified_clean_images": 0,
+      "clean_false_alarm_rate": null,
+      "false_boxes_per_image": 0.06363636363636363,
+      "shared_positive_unflagged_rate": 0.36466165413533835,
+      "unscored_model_class_predictions": 0,
+      "fp_flagged_full_images": 25,
+      "roi_proxy_images": 202,
+      "roi_proxy_flags": 0,
+      "roi_proxy_flag_rate": 0.0
+    },
+    "clean": {
+      "images": 100,
+      "flagged_images": 0,
+      "false_boxes": 0,
+      "false_alarm_rate": 0.0,
+      "wilson_95_interval": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "scope": "Predicted-region flag rate on source-labeled visually normal images; not automatic factory rejection or electrical certification"
+    },
+    "model_version": "yolo-pcb-54ff3eba716a-p0d55f9b8",
+    "metadata_sha256": "be55e7131245cb53359d456886cbf9e10858f1ebc2a22658485e49c1ab7e6847"
+  },
+  "accepted": false,
+  "selection_sha256": "a3dbece61fa78ace95bb07ba116ac1de33ec0ab3d99a110c52400dc0d2b6b20d",
+  "reserved_full_images": 440
+}

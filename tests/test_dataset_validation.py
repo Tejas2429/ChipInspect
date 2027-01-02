@@ -136,6 +136,24 @@ def test_checkpoint_selection_rejects_high_ap_with_excess_false_alarms():
         select_checkpoint([different], counts(), clean)
 
 
+def test_no_increase_contract_is_distinct_from_optional_twenty_percent_margin():
+    reference = {
+        "tp": 409,
+        "fp": 46,
+        "fn": 705,
+        "images": 1024,
+        "fp_flagged_full_images": 40,
+        "roi_proxy_images": 412,
+        "roi_proxy_flags": 0,
+    }
+    candidate = {**reference, "tp": 413, "fn": 701, "fp": 43}
+    clean = {"images": 100, "flagged_images": 0, "false_boxes": 0}
+    assert qualifies(candidate, clean, reference, clean, factor=1.0)
+    assert not qualifies(candidate, clean, reference, clean, factor=0.8)
+    assert not qualifies({**candidate, "fp": 47}, clean, reference, clean, factor=1.0)
+    assert not qualifies({**candidate, "fp_flagged_full_images": 41}, clean, reference, clean, factor=1.0)
+
+
 def test_fine_threshold_grid_can_recover_recall_without_extra_false_boxes():
     truth = [{"class_id": 0, "box": [0, 0, 5, 5]}, {"class_id": 0, "box": [8, 0, 13, 5]}]
     predictions = [{**g, "confidence": 0.511} for g in truth] + [

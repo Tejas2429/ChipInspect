@@ -7,6 +7,8 @@ import cv2
 import numpy as np
 
 SCHEMA = "pcb-numpy-hog32-gray16-class-v1"
+SCHEMA_V2 = "pcb-numpy-context-core-quality-v2"
+SCHEMA_FEATURES = {SCHEMA: 592, SCHEMA_V2: 1180}
 CELL_IDS = np.repeat(np.arange(4), 8)[:, None] * 4 + np.repeat(np.arange(4), 8)[None, :]
 
 
@@ -15,16 +17,18 @@ def load_verifier(directory, expected):
 
     path = directory / "verifier.joblib"
     stored = json.loads((directory / "verifier.json").read_text())
-    if expected.get("schema") != SCHEMA or stored.get("schema") != SCHEMA:
+    schema = expected.get("schema")
+    if schema not in SCHEMA_FEATURES or stored.get("schema") != schema:
         raise ValueError("Unsupported patch verifier feature schema")
     digest = hashlib.sha256(path.read_bytes()).hexdigest()
     if digest != expected.get("sha256") or digest != stored.get("sha256"):
         raise ValueError("Patch verifier checksum mismatch")
     # Model artifacts are trusted administrator-created files, never inspection uploads.
     classifier = joblib.load(path)
-    if classifier.n_features_in_ != 592 or list(classifier.classes_) != [0, 1]:
+    if classifier.n_features_in_ != SCHEMA_FEATURES[schema] or list(classifier.classes_) != [0, 1]:
         raise ValueError("Incompatible patch verifier")
     classifier.n_jobs = 1
+    classifier._chipinspect_schema = schema
     return classifier
 
 
@@ -52,7 +56,9 @@ def hog_features(small):
     return blocks.ravel().astype(np.float32)
 
 
-def patch_features(image, box, label):
+def patch_features(image, box, label, *, schema=SCHEMA):
+    if schema not in SCHEMA_FEATURES:
+        raise ValueError("Unsupported patch feature schema")
     x1, y1, x2, y2 = box
     width, height = max(24, (x2 - x1) * 1.8), max(24, (y2 - y1) * 1.8)
     cx, cy = (x1 + x2) / 2, (y1 + y2) / 2
@@ -75,7 +81,28 @@ def patch_features(image, box, label):
         float((small > 192).mean()),
         float(small.std()) / 255,
     ]
-    return np.concatenate([hog_features(small), pixels, one_hot, geometry]).astype(np.float32)
+    context = np.concatenate([hog_features(small), pixels, one_hot, geometry]).astype(np.float32)
+    if schema == SCHEMA:
+        return context
+    core_left, core_top = max(0, int(np.floor(x1))), max(0, int(np.floor(y1)))
+    core_right, core_bottom = min(image.shape[1], int(np.ceil(x2))), min(image.shape[0], int(np.ceil(y2)))
+    if core_right <= core_left or core_bottom <= core_top:
+        raise ValueError("Invalid verifier core crop")
+    core = cv2.cvtColor(image[core_top:core_bottom, core_left:core_right], cv2.COLOR_RGB2GRAY)
+    core_small = cv2.resize(core, (32, 32), interpolation=cv2.INTER_AREA)
+    core_pixels = cv2.resize(core_small, (16, 16), interpolation=cv2.INTER_AREA).ravel() / 255
+    actual_width, actual_height = x2 - x1, y2 - y1
+    box_geometry = [
+        actual_width / image.shape[1],
+        actual_height / image.shape[0],
+        min(actual_width / max(actual_height, 1e-6), 5) / 5,
+        min(actual_width / width, 1),
+        min(actual_height / height, 1),
+        float(core_small.std()) / 255,
+        float((core_small < 64).mean()),
+        float((core_small > 192).mean()),
+    ]
+    return np.concatenate([context, hog_features(core_small), core_pixels, box_geometry]).astype(np.float32)
 
 
 def verify_predictions(classifier, image, predictions, *, detector_weight=0.5, high_verifier_boost=None):
@@ -83,7 +110,8 @@ def verify_predictions(classifier, image, predictions, *, detector_weight=0.5, h
         raise ValueError("Detector score weight must be between zero and one")
     if not predictions:
         return []
-    features = np.stack([patch_features(image, p["box"], p["class_id"]) for p in predictions])
+    schema = getattr(classifier, "_chipinspect_schema", SCHEMA)
+    features = np.stack([patch_features(image, p["box"], p["class_id"], schema=schema) for p in predictions])
     probabilities = classifier.predict_proba(features)[:, list(classifier.classes_).index(1)]
     result = [
         {

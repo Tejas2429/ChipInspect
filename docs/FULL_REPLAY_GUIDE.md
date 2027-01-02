@@ -1,5 +1,7 @@
 # Full-replay training and constrained checkpoint selection
 
+> The 440-image cohort described here has now been consumed by the [repair comparison](REPLAY_REPAIR_RESULTS.md). Keep this guide as the recorded workflow; do not reuse those images as a fresh acceptance set.
+
 This batch keeps the entire original AOI training set, adds the previously allocated training extension, checks data integrity and split leakage, and selects a saved epoch by recall under a fixed false-alarm budget. All training and evaluation run locally; no paid API or cloud account is required.
 
 ## Data checks
